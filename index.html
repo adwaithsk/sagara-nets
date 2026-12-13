@@ -1554,7 +1554,7 @@
          */
         const TRANSLATIONS = {
             en: {
-                eyebrow: 'Marine & Commercial Fishing Supplies',
+                eyebrow: 'Marine Fishing Supplies',
                 companyName: 'SAGARA NETS & ACCESSORIES',
                 tagline: 'North Malabar’s leading supplier of world-class imported and domestic fishing equipment.',
                 cred1Top: '3 Branches',
@@ -1593,9 +1593,9 @@
                 maheAddress: 'Opp. Old Fish Market, Main Road, Mahe, Pondicherry - 673310',
                 openMaps: 'Open in Google Maps',
                 branchNileshwar: 'Nileshwar Branch',
-                nileshwarCity: 'Nileshwar, Kerala',
+                nileshwarCity: 'Thaikkadappuram, Kerala',
                 branchKoyilandy: 'Koyilandy Branch',
-                koyilandyCity: 'Koyilandy, Kerala',
+                koyilandyCity: 'Customs Rd, Koyilandy, Kerala',
                 maps: 'Maps',
                 emailLabel: 'Email',
                 copy: 'Copy',
@@ -1650,9 +1650,9 @@
                 maheAddress: 'ഓൾഡ് ഫിഷ് മാർക്കറ്റിന് എതിർവശം, മെയിൻ റോഡ്, മാഹി, പുതുച്ചേരി - 673310',
                 openMaps: 'ഗൂഗിൾ മാപ്പിൽ കാണുക',
                 branchNileshwar: 'നീലേശ്വരം ശാഖ',
-                nileshwarCity: 'നീലേശ്വരം, കേരളം',
+                nileshwarCity: 'തൈക്കടപ്പുറം, കേരളം',
                 branchKoyilandy: 'കൊയിലാണ്ടി ശാഖ',
-                koyilandyCity: 'കൊയിലാണ്ടി, കേരളം',
+                koyilandyCity: 'കസ്റ്റംസ് റോഡ്, കൊയിലാണ്ടി, കേരളം',
                 maps: 'മാപ്പ്',
                 emailLabel: 'ഇമെയിൽ',
                 copy: 'കോപ്പി',
@@ -1842,6 +1842,46 @@
                 });
             } else {
                 copyText(window.location.href, 'toastLinkCopied');
+            }
+        }
+
+        /**
+         * Generates and downloads a vCard 3.0 (.vcf) file containing
+         * all Sagara Nets & Accessories contact details.
+         */
+        function downloadVCard() {
+            try {
+                const vCardLines = [
+                    'BEGIN:VCARD',
+                    'VERSION:3.0',
+                    'FN:Sagara Nets & Accessories',
+                    'ORG:Sagara Nets & Accessories',
+                    'TITLE:All-Kerala Dealer for Janatha Fishnet',
+                    'TEL;TYPE=CELL,VOICE:+919037451799',
+                    'TEL;TYPE=CELL,VOICE:+916238295620',
+                    'TEL;TYPE=WORK,VOICE:04902551500',
+                    'TEL;TYPE=WORK,VOICE:+918089370666',
+                    'EMAIL;TYPE=PREF,INTERNET:sagaramahe2022@gmail.com',
+                    'ADR;TYPE=WORK:;;Opp. Old Fish Market\\, Main Road;Mahe;Pondicherry;673310;India',
+                    'NOTE:Contacts: Aswin (+91 90374 51799), Zemir (+91 62382 95620), Nileshwar Branch (+91 80893 70666). Branches: Mahe, Nileshwar (Thaikkadappuram), Koyilandy (Customs Rd). GSTIN: 34ATYPV7095F1ZP',
+                    'END:VCARD'
+                ];
+
+                const vCardData = vCardLines.join('\r\n');
+                const blob = new Blob([vCardData], { type: 'text/vcard;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = 'Sagara_Nets_and_Accessories.vcf';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+
+                setTimeout(() => URL.revokeObjectURL(url), 1000);
+                showToast('toastVcardDownloaded');
+            } catch (err) {
+                showToast('toastVcardFailed');
             }
         }
 
