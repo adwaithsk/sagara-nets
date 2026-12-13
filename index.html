@@ -4,22 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sagara Nets &amp; Accessories — Official Digital Contact Card</title>
-    <meta name="description" content="Sagara Nets &amp; Accessories — North Malabar’s leading supplier of world-class imported and domestic fishing equipment. Authorized All-Kerala Dealer for Janatha Fishnet.">
+    <meta name="description" content="Sagara Nets &amp; Accessories — North Malabar’s leading supplier of world-class imported and domestic fishing equipment. All-Kerala Dealer for Janatha Fishnet.">
 
     <!-- Mobile Browser Theme Color -->
     <meta name="theme-color" content="#0B1E36">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
     <!-- Favicon (Inline SVG) & Apple Touch Icon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B1E36'/%3E%3Cpath d='M32 12L52 32L32 52L12 32Z' fill='none' stroke='%23B91C1C' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M22 22L42 42M42 22L22 42' stroke='%23FFFFFF' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%230EA5E9'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B1E36'/%3E%3Cpath d='M32 12L52 32L32 52L12 32Z' fill='none' stroke='%23B91C1C' stroke-width='4.5' stroke-linejoin='round'/%3E%3Cpath d='M22 22L42 42M42 22L22 42' stroke='%23FFFFFF' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%23FFFFFF'/%3E%3C/svg%3E">
     <link rel="apple-touch-icon" href="./sagara-logo.png">
 
     <!-- Open Graph & Twitter Card Meta Tags for Rich WhatsApp / Social Previews -->
-    <!-- NOTE: Update https://sagaranets.pages.dev below if your live domain differs -->
+    <!-- NOTE: Update https://sagaranets.pages.dev below if your live URL differs -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Sagara Nets &amp; Accessories">
     <meta property="og:title" content="Sagara Nets &amp; Accessories — Official Digital Contact Card">
-    <meta property="og:description" content="North Malabar's leading supplier of world-class imported and domestic fishing equipment. Authorized All-Kerala Dealer for Janatha Fishnet. Branches in Mahe, Nileshwar &amp; Koyilandy.">
+    <meta property="og:description" content="North Malabar’s leading supplier of world-class imported and domestic fishing equipment. All-Kerala Dealer for Janatha Fishnet. Branches in Mahe, Nileshwar &amp; Koyilandy.">
     <meta property="og:url" content="https://sagaranets.pages.dev/">
     <meta property="og:image" content="https://sagaranets.pages.dev/sagara-logo.png">
     <meta property="og:image:alt" content="Sagara Nets &amp; Accessories Logo">
@@ -28,52 +28,77 @@
     <meta name="twitter:description" content="All-Kerala Dealer for Janatha Fishnet. Branches in Mahe, Nileshwar &amp; Koyilandy.">
     <meta name="twitter:image" content="https://sagaranets.pages.dev/sagara-logo.png">
 
-    <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono & Noto Sans Malayalam -->
+    <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Malayalam ONLY -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+Malayalam:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
         /* ==========================================
-           DESIGN TOKENS & BASE RESET
+           EXECUTIVE COLOUR SYSTEM & DESIGN TOKENS
            ========================================== */
         :root {
             --navy: #0B1E36;
             --navy-mid: #132B4C;
             --navy-light: #1A3A63;
-            --maritime: #0369A1;
-            --maritime-hover: #075985;
-            --sky: #0EA5E9;
-            --sky-light: #7DD3FC;
-            --sky-soft: #BAE6FD;
             --crimson: #B91C1C;
+            --crimson-dark: #991B1B;
             --crimson-soft: #FEF2F2;
             --whatsapp: #15803D;
             --whatsapp-hover: #166534;
+
             --bg-page-top: #F1F5F9;
             --bg-page-bottom: #E2E8F0;
             --surface-main: #F8FAFC;
             --surface-card: #FFFFFF;
             --surface-subtle: #F1F5F9;
-            --border-light: #E2E8F0;
-            --border-subtle: #F1F5F9;
+
+            --border-card: #CBD5E1;
+            --border-divider: #E2E8F0;
+
+            /* High Outdoor Sunlight Contrast Text Tokens */
             --text-primary: #0F172A;
-            --text-secondary: #475569;
-            --text-muted: #64748B;
-            --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
-            --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-            --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+            --text-secondary: #334155;
+            --text-footer: #475569;
+            --text-on-dark: #FFFFFF;
+            --text-on-dark-muted: #E2E8F0;
+
+            --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
             --radius-card: 1rem;
             --radius-btn: 0.75rem;
             --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
         }
 
-        /* Prioritize Noto Sans Malayalam when Malayalam is active */
+        /* ==========================================
+           MALAYALAM TYPOGRAPHY & LETTER-SPACING FIX
+           ========================================== */
         html[lang="ml"] {
-            --font-display: 'Noto Sans Malayalam', 'Plus Jakarta Sans', system-ui, sans-serif;
-            --font-sans: 'Noto Sans Malayalam', 'Inter', system-ui, sans-serif;
+            --font-sans: 'Noto Sans Malayalam', 'Plus Jakarta Sans', system-ui, sans-serif;
         }
 
+        html[lang="ml"] body,
+        html[lang="ml"] p {
+            line-height: 1.65;
+        }
+
+        html[lang="ml"] h1,
+        html[lang="ml"] h2,
+        html[lang="ml"] h3,
+        html[lang="ml"] .btn,
+        html[lang="ml"] .btn-copy,
+        html[lang="ml"] .eyebrow-text,
+        html[lang="ml"] .dealer-badge-text,
+        html[lang="ml"] .section-tag,
+        html[lang="ml"] .ho-badge,
+        html[lang="ml"] .info-label,
+        html[lang="ml"] .marquee-subtitle {
+            letter-spacing: 0 !important;
+            text-transform: none !important;
+        }
+
+        /* ==========================================
+           BASE RESET
+           ========================================== */
         *, *::before, *::after {
             box-sizing: border-box;
             margin: 0;
@@ -118,7 +143,7 @@
         }
 
         :focus-visible {
-            outline: 2px solid var(--sky);
+            outline: 2px solid var(--crimson);
             outline-offset: 2px;
         }
 
@@ -126,8 +151,12 @@
             display: none !important;
         }
 
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+
         /* ==========================================
-           MAIN CONTAINER & ACCENT BAR
+           MAIN CONTAINER & TOP ACCENT BAR
            ========================================== */
         .card-shell {
             width: 100%;
@@ -136,32 +165,25 @@
             border-radius: 1.5rem;
             overflow: hidden;
             box-shadow: 0 24px 60px -15px rgba(11, 30, 54, 0.22);
-            border: 1px solid var(--border-light);
+            border: 1px solid var(--border-card);
             align-self: flex-start;
         }
 
         .top-accent-bar {
             height: 4px;
             width: 100%;
-            background: linear-gradient(90deg, var(--maritime) 0%, var(--sky) 55%, var(--crimson) 100%);
+            background: linear-gradient(90deg, var(--crimson) 0%, var(--navy) 100%);
         }
 
         /* ==========================================
-           1. CORPORATE MARITIME HERO HEADER
+           1. SPLIT HERO HEADER
            ========================================== */
-        .hero-maritime {
-            background-color: var(--navy);
-            background-image:
-                radial-gradient(circle at 85% 15%, rgba(3, 105, 161, 0.28) 0%, transparent 55%),
-                radial-gradient(circle at 15% 85%, rgba(185, 28, 28, 0.14) 0%, transparent 50%),
-                url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 16L16 0L32 16L16 32Z' fill='none' stroke='%23FFFFFF' stroke-opacity='0.05' stroke-width='1'/%3E%3Ccircle cx='16' cy='0' r='1.1' fill='%23FFFFFF' fill-opacity='0.08'/%3E%3Ccircle cx='0' cy='16' r='1.1' fill='%23FFFFFF' fill-opacity='0.08'/%3E%3C/svg%3E"),
-                linear-gradient(160deg, var(--navy) 0%, var(--navy-mid) 100%);
-            color: #FFFFFF;
-            padding: 1.25rem 1.25rem 1.75rem;
-            position: relative;
+        /* TOP BAND: Pure White Surface (Unboxed Logo) */
+        .hero-top-band {
+            background-color: var(--surface-card);
+            padding: 1.125rem 1.25rem 1.5rem;
         }
 
-        /* Top Row: Eyebrow Pill + Language Toggle */
         .hero-topbar {
             display: flex;
             align-items: center;
@@ -170,15 +192,10 @@
             margin-bottom: 1.25rem;
         }
 
-        .eyebrow-pill {
+        .eyebrow-wrap {
             display: inline-flex;
             align-items: center;
             gap: 0.45rem;
-            padding: 0.375rem 0.75rem;
-            border-radius: 9999px;
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            backdrop-filter: blur(4px);
             min-width: 0;
         }
 
@@ -186,73 +203,59 @@
             width: 6px;
             height: 6px;
             border-radius: 9999px;
-            background-color: #38BDF8;
-            box-shadow: 0 0 8px rgba(56, 189, 248, 0.85);
+            background-color: var(--crimson);
             flex-shrink: 0;
         }
 
         .eyebrow-text {
-            font-family: var(--font-display);
             font-size: 0.625rem;
             font-weight: 700;
             letter-spacing: 0.1em;
             text-transform: uppercase;
-            color: #F1F5F9;
+            color: var(--text-secondary);
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
         }
 
-        html[lang="ml"] .eyebrow-text {
-            letter-spacing: 0.01em;
-            text-transform: none;
-            font-size: 0.6875rem;
-        }
-
-        /* Segmented Language Toggle */
+        /* Compact EN | മല Language Toggle */
         .lang-toggle {
             display: inline-flex;
             align-items: center;
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.18);
+            background-color: var(--surface-subtle);
+            border: 1px solid var(--border-card);
             border-radius: 9999px;
             padding: 2px;
             flex-shrink: 0;
         }
 
         .lang-btn {
-            font-family: var(--font-display);
             font-size: 0.6875rem;
             font-weight: 700;
-            padding: 0.35rem 0.625rem;
+            padding: 0.35rem 0.65rem;
             min-height: 30px;
             border-radius: 9999px;
-            color: #CBD5E1;
+            color: var(--text-secondary);
             transition: background-color var(--transition-fast), color var(--transition-fast);
             line-height: 1;
         }
 
         .lang-btn[aria-pressed="true"] {
-            background-color: #FFFFFF;
-            color: var(--navy);
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+            background-color: var(--navy);
+            color: #FFFFFF;
+            box-shadow: 0 1px 2px rgba(11, 30, 54, 0.25);
         }
 
         .lang-btn:not([aria-pressed="true"]):hover {
-            color: #FFFFFF;
+            color: var(--navy);
         }
 
-        /* Brand Logo Plate */
-        .logo-plate {
-            background-color: #FFFFFF;
-            border-radius: var(--radius-card);
-            padding: 1rem;
-            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25);
-            border: 1px solid rgba(255, 255, 255, 0.9);
+        /* Unboxed Logo Stage */
+        .logo-stage {
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 1.25rem;
+            padding: 0.25rem 0.5rem;
         }
 
         .logo-picture {
@@ -262,15 +265,16 @@
         }
 
         .logo-img {
-            width: 100%;
-            max-height: 110px;
+            max-height: 112px;
+            width: auto;
+            max-width: 100%;
             height: auto;
             object-fit: contain;
         }
 
         .logo-fallback {
             width: 100%;
-            padding: 0.375rem 0.25rem;
+            padding: 0.5rem 0.25rem;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -278,15 +282,14 @@
         }
 
         .logo-fallback-icon {
-            width: 44px;
-            height: 44px;
+            width: 46px;
+            height: 46px;
             flex-shrink: 0;
         }
 
         .logo-fallback-title {
             display: block;
-            font-family: var(--font-display);
-            font-size: 1.125rem;
+            font-size: 1.25rem;
             font-weight: 800;
             letter-spacing: -0.02em;
             color: var(--navy);
@@ -295,7 +298,6 @@
 
         .logo-fallback-sub {
             display: block;
-            font-family: var(--font-display);
             font-size: 0.625rem;
             font-weight: 700;
             letter-spacing: 0.14em;
@@ -305,37 +307,89 @@
             line-height: 1;
         }
 
-        /* Company Title & Tagline */
+        /* 2px Brand Crimson Divider */
+        .hero-divider {
+            height: 2px;
+            width: 100%;
+            background-color: var(--crimson);
+        }
+
+        /* BOTTOM BAND: Deep Ocean Navy with Geometric Net Mesh */
+        .hero-bottom-band {
+            background-color: var(--navy);
+            background-image:
+                radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.06) 0%, transparent 55%),
+                radial-gradient(circle at 15% 85%, rgba(185, 28, 28, 0.14) 0%, transparent 50%),
+                url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 16L16 0L32 16L16 32Z' fill='none' stroke='%23FFFFFF' stroke-opacity='0.05' stroke-width='1'/%3E%3Ccircle cx='16' cy='0' r='1.1' fill='%23FFFFFF' fill-opacity='0.08'/%3E%3Ccircle cx='0' cy='16' r='1.1' fill='%23FFFFFF' fill-opacity='0.08'/%3E%3C/svg%3E"),
+                linear-gradient(160deg, var(--navy) 0%, var(--navy-mid) 100%);
+            color: var(--text-on-dark);
+            padding: 1.5rem 1.25rem 1.75rem;
+        }
+
         .hero-identity {
             text-align: center;
         }
 
         .company-name {
-            font-family: var(--font-display);
             font-size: 1.25rem;
             font-weight: 800;
             letter-spacing: -0.015em;
-            color: #FFFFFF;
+            color: var(--text-on-dark);
             line-height: 1.3;
         }
 
         .company-tagline {
             margin: 0.5rem auto 0;
             font-size: 0.875rem;
-            color: #CBD5E1;
+            color: var(--text-on-dark-muted);
             line-height: 1.55;
             max-width: 350px;
         }
 
-        /* Authorized All-Kerala Dealer Spotlight Card */
+        /* 3-Column Credibility Strip */
+        .credibility-strip {
+            margin-top: 1.125rem;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 0.75rem;
+            padding: 0.625rem 0.25rem;
+        }
+
+        .cred-col {
+            text-align: center;
+            padding: 0.125rem 0.375rem;
+        }
+
+        .cred-col + .cred-col {
+            border-left: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .cred-primary {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            line-height: 1.25;
+        }
+
+        .cred-secondary {
+            display: block;
+            font-size: 0.6875rem;
+            font-weight: 500;
+            color: var(--text-on-dark-muted);
+            margin-top: 0.125rem;
+            line-height: 1.25;
+        }
+
+        /* Authorized All-Kerala Dealer Spotlight (Janatha Fishnet) */
         .dealer-spotlight {
-            margin-top: 1.25rem;
+            margin-top: 1.125rem;
+            background-color: #FFFFFF;
             border-radius: var(--radius-card);
-            background: rgba(26, 58, 99, 0.78);
-            border: 1px solid rgba(56, 189, 248, 0.3);
-            padding: 0.75rem;
-            backdrop-filter: blur(4px);
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            padding: 0.875rem 1rem;
+            box-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.35);
             text-align: center;
         }
 
@@ -344,37 +398,29 @@
             align-items: center;
             justify-content: center;
             gap: 0.375rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            background-color: var(--crimson-soft);
+            border: 1px solid rgba(185, 28, 28, 0.2);
         }
 
         .dealer-badge-icon {
-            width: 14px;
-            height: 14px;
-            color: #38BDF8;
+            width: 13px;
+            height: 13px;
+            color: var(--crimson);
             flex-shrink: 0;
         }
 
         .dealer-badge-text {
-            font-family: var(--font-display);
             font-size: 0.625rem;
             font-weight: 700;
-            letter-spacing: 0.13em;
+            letter-spacing: 0.1em;
             text-transform: uppercase;
-            color: var(--sky-soft);
+            color: var(--crimson-dark);
         }
 
-        html[lang="ml"] .dealer-badge-text {
-            letter-spacing: 0.01em;
-            text-transform: none;
-            font-size: 0.75rem;
-        }
-
-        .dealer-logo-plate {
+        .dealer-logo-wrap {
             margin-top: 0.625rem;
-            background-color: #FFFFFF;
-            border-radius: 0.75rem;
-            padding: 0.625rem 1rem;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-            border: 1px solid rgba(255, 255, 255, 0.9);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -399,20 +445,20 @@
             letter-spacing: -0.02em;
         }
 
-        .dealer-fallback-blue { color: #005AA7; }
-        .dealer-fallback-pink { color: #D83A8A; }
+        .dealer-fallback-navy { color: var(--navy); }
+        .dealer-fallback-crimson { color: var(--crimson); }
 
         .dealer-slogan {
-            margin-top: 0.5rem;
+            margin-top: 0.45rem;
             font-size: 0.75rem;
+            font-weight: 500;
             font-style: italic;
-            color: var(--sky-soft);
-            opacity: 0.95;
+            color: var(--text-secondary);
         }
 
         /* Hero Primary Actions */
         .hero-actions {
-            margin-top: 1.25rem;
+            margin-top: 1.125rem;
             display: flex;
             flex-direction: column;
             gap: 0.625rem;
@@ -424,12 +470,14 @@
             gap: 0.625rem;
         }
 
+        /* ==========================================
+           SHARED BUTTON SYSTEM
+           ========================================== */
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 0.45rem;
-            font-family: var(--font-display);
             font-weight: 600;
             border-radius: var(--radius-btn);
             min-height: 44px;
@@ -454,7 +502,7 @@
             color: var(--navy);
             font-weight: 700;
             font-size: 0.875rem;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
         }
 
         .btn-hero-primary:hover {
@@ -462,31 +510,198 @@
         }
 
         .btn-hero-primary .btn-icon {
-            color: var(--maritime);
+            color: var(--crimson);
         }
 
         .btn-hero-secondary {
             width: 100%;
             background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.22);
+            border: 1px solid rgba(255, 255, 255, 0.28);
             color: #FFFFFF;
             font-size: 0.8125rem;
         }
 
         .btn-hero-secondary:hover {
-            background: rgba(255, 255, 255, 0.16);
+            background: rgba(255, 255, 255, 0.18);
         }
 
-        .btn-hero-secondary .btn-icon {
-            color: var(--sky-light);
+        .btn-navy {
+            flex: 1;
+            background-color: var(--navy);
+            color: #FFFFFF;
+            font-size: 0.75rem;
+            box-shadow: 0 1px 2px rgba(11, 30, 54, 0.16);
+        }
+
+        .btn-navy:hover {
+            background-color: var(--navy-mid);
+        }
+
+        .btn-whatsapp {
+            flex: 1;
+            background-color: var(--whatsapp);
+            color: #FFFFFF;
+            font-size: 0.75rem;
+            box-shadow: 0 1px 2px rgba(21, 128, 61, 0.18);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--whatsapp-hover);
+        }
+
+        .btn-outline {
+            width: 100%;
+            background-color: var(--surface-card);
+            border: 1px solid var(--navy);
+            color: var(--navy);
+            font-size: 0.75rem;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--navy);
+            color: #FFFFFF;
+        }
+
+        .btn-subtle {
+            flex: 1;
+            background-color: var(--surface-main);
+            border: 1px solid var(--border-card);
+            color: var(--text-primary);
+            font-size: 0.75rem;
+        }
+
+        .btn-subtle:hover {
+            background-color: var(--surface-subtle);
+            border-color: var(--navy);
+        }
+
+        .btn-full {
+            width: 100%;
         }
 
         /* ==========================================
-           2. ALSO STOCKING INFINITE MARQUEE
+           MAIN CONTENT WRAPPER & SHARED CARDS
+           ========================================== */
+        .content-stack {
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .section-card {
+            background-color: var(--surface-card);
+            border-radius: var(--radius-card);
+            padding: 1.25rem;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+            border: 1px solid var(--border-card);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            padding-bottom: 0.75rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--border-divider);
+        }
+
+        .section-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+
+        .section-tag {
+            font-size: 0.625rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--crimson);
+            text-align: right;
+        }
+
+        /* ==========================================
+           SECTION 1: DIRECT CONTACTS
+           ========================================== */
+        .contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-row {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .contact-row--bordered {
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-divider);
+        }
+
+        .contact-name {
+            font-weight: 700;
+            font-size: 0.9375rem;
+            color: var(--text-primary);
+        }
+
+        .contact-number {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-top: 0.125rem;
+        }
+
+        .action-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* ==========================================
+           SECTION 2: WHAT WE SUPPLY
+           ========================================== */
+        .supply-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.5rem;
+        }
+
+        .supply-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.625rem 0.75rem;
+            border-radius: 0.75rem;
+            background-color: var(--surface-main);
+            border: 1px solid var(--border-card);
+        }
+
+        .supply-icon {
+            width: 16px;
+            height: 16px;
+            color: var(--navy);
+            flex-shrink: 0;
+        }
+
+        .supply-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            line-height: 1.25;
+        }
+
+        /* ==========================================
+           SECTION 3: FULL-BLEED SUPPLIERS MARQUEE
            ========================================== */
         .marquee-section {
-            background-color: rgba(241, 245, 249, 0.85);
-            border-bottom: 1px solid var(--border-light);
+            background-color: var(--surface-subtle);
+            border-top: 1px solid var(--border-card);
+            border-bottom: 1px solid var(--border-card);
             padding: 1rem 0;
         }
 
@@ -500,25 +715,18 @@
         }
 
         .marquee-title {
-            font-family: var(--font-display);
-            font-size: 0.75rem;
+            font-size: 0.8125rem;
             font-weight: 700;
             color: var(--navy);
             letter-spacing: -0.01em;
         }
 
         .marquee-subtitle {
-            font-family: var(--font-display);
             font-size: 0.625rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.1em;
-            color: var(--text-muted);
-        }
-
-        html[lang="ml"] .marquee-subtitle {
-            text-transform: none;
-            letter-spacing: 0.01em;
+            color: var(--text-secondary);
         }
 
         .marquee-viewport {
@@ -554,7 +762,7 @@
             padding: 0 1rem;
             border-radius: 0.75rem;
             background-color: #FFFFFF;
-            border: 1px solid rgba(226, 232, 240, 0.9);
+            border: 1px solid var(--border-card);
             box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
             display: flex;
             align-items: center;
@@ -571,7 +779,6 @@
         }
 
         .supplier-fallback {
-            font-family: var(--font-display);
             font-size: 0.75rem;
             font-weight: 700;
             letter-spacing: -0.01em;
@@ -601,172 +808,7 @@
         }
 
         /* ==========================================
-           MAIN CONTENT WRAPPER & SHARED CARDS
-           ========================================== */
-        .content-stack {
-            padding: 1rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        .section-card {
-            background-color: var(--surface-card);
-            border-radius: var(--radius-card);
-            padding: 1.25rem;
-            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
-            border: 1px solid rgba(226, 232, 240, 0.9);
-        }
-
-        .section-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 0.5rem;
-            padding-bottom: 0.75rem;
-            margin-bottom: 1rem;
-            border-bottom: 1px solid var(--border-subtle);
-        }
-
-        .section-title {
-            font-family: var(--font-display);
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            letter-spacing: -0.01em;
-        }
-
-        .section-tag {
-            font-family: var(--font-display);
-            font-size: 0.625rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.11em;
-            color: var(--maritime);
-            text-align: right;
-        }
-
-        html[lang="ml"] .section-tag {
-            text-transform: none;
-            letter-spacing: 0.01em;
-            font-size: 0.6875rem;
-        }
-
-        /* ==========================================
-           3. COMPACT "WHAT WE SUPPLY" STRIP
-           ========================================== */
-        .supply-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 0.5rem;
-        }
-
-        .supply-item {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.625rem 0.75rem;
-            border-radius: 0.75rem;
-            background-color: var(--surface-main);
-            border: 1px solid var(--border-light);
-        }
-
-        .supply-icon {
-            width: 16px;
-            height: 16px;
-            color: var(--maritime);
-            flex-shrink: 0;
-        }
-
-        .supply-label {
-            font-family: var(--font-display);
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: var(--text-primary);
-            line-height: 1.25;
-        }
-
-        /* ==========================================
-           4. DIRECT CONTACTS SECTION
-           ========================================== */
-        .contact-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        .contact-row {
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-        }
-
-        .contact-row--bordered {
-            padding-bottom: 1rem;
-            border-bottom: 1px solid var(--border-subtle);
-        }
-
-        .contact-name {
-            font-family: var(--font-display);
-            font-weight: 700;
-            font-size: 0.9375rem;
-            color: var(--text-primary);
-        }
-
-        .contact-number {
-            font-family: var(--font-mono);
-            font-size: 0.875rem;
-            font-weight: 500;
-            color: var(--text-secondary);
-            margin-top: 0.125rem;
-        }
-
-        .action-group {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .btn-navy {
-            flex: 1;
-            background-color: var(--navy);
-            color: #FFFFFF;
-            font-size: 0.75rem;
-            box-shadow: 0 1px 2px rgba(11, 30, 54, 0.12);
-        }
-
-        .btn-navy:hover {
-            background-color: var(--navy-mid);
-        }
-
-        .btn-whatsapp {
-            flex: 1;
-            background-color: var(--whatsapp);
-            color: #FFFFFF;
-            font-size: 0.75rem;
-            box-shadow: 0 1px 2px rgba(21, 128, 61, 0.16);
-        }
-
-        .btn-whatsapp:hover {
-            background-color: var(--whatsapp-hover);
-        }
-
-        .btn-outline {
-            width: 100%;
-            background-color: var(--surface-main);
-            border: 1px solid #CBD5E1;
-            color: var(--navy);
-            font-size: 0.75rem;
-        }
-
-        .btn-outline:hover {
-            background-color: var(--navy);
-            border-color: var(--navy);
-            color: #FFFFFF;
-        }
-
-        /* ==========================================
-           5. OUR BRANCHES SECTION
+           SECTION 4: OUR BRANCHES
            ========================================== */
         .branch-list {
             display: flex;
@@ -777,8 +819,8 @@
         .branch-ho {
             padding: 1rem;
             border-radius: 0.75rem;
-            background-color: rgba(248, 250, 252, 0.95);
-            border: 1px solid var(--border-light);
+            background-color: var(--surface-main);
+            border: 1px solid var(--border-card);
         }
 
         .branch-ho-top {
@@ -802,7 +844,6 @@
         }
 
         .branch-ho-name {
-            font-family: var(--font-display);
             font-weight: 700;
             font-size: 0.9375rem;
             color: var(--text-primary);
@@ -813,7 +854,6 @@
             border-radius: 9999px;
             background-color: var(--navy);
             color: #FFFFFF;
-            font-family: var(--font-display);
             font-size: 0.625rem;
             font-weight: 700;
             text-transform: uppercase;
@@ -821,13 +861,9 @@
             white-space: nowrap;
         }
 
-        html[lang="ml"] .ho-badge {
-            text-transform: none;
-            letter-spacing: 0;
-        }
-
         .branch-address {
             font-size: 0.8125rem;
+            font-weight: 500;
             color: var(--text-secondary);
             margin-top: 0.5rem;
             line-height: 1.55;
@@ -837,30 +873,17 @@
             margin-top: 0.875rem;
         }
 
-        .btn-maritime {
-            width: 100%;
-            background-color: var(--maritime);
-            color: #FFFFFF;
-            font-size: 0.75rem;
-            box-shadow: 0 1px 3px rgba(3, 105, 161, 0.2);
-        }
-
-        .btn-maritime:hover {
-            background-color: var(--maritime-hover);
-        }
-
         .branch-card {
             padding: 0.875rem;
             border-radius: 0.75rem;
             background-color: #FFFFFF;
-            border: 1px solid rgba(226, 232, 240, 0.9);
+            border: 1px solid var(--border-card);
             display: flex;
             flex-direction: column;
             gap: 0.75rem;
         }
 
         .branch-name {
-            font-family: var(--font-display);
             font-weight: 700;
             font-size: 0.875rem;
             color: var(--text-primary);
@@ -868,25 +891,13 @@
 
         .branch-city {
             font-size: 0.75rem;
-            color: var(--text-muted);
+            font-weight: 500;
+            color: var(--text-secondary);
             margin-top: 0.125rem;
         }
 
-        .btn-subtle {
-            flex: 1;
-            background-color: var(--surface-main);
-            border: 1px solid var(--border-light);
-            color: #334155;
-            font-size: 0.75rem;
-        }
-
-        .btn-subtle:hover {
-            background-color: var(--surface-subtle);
-            color: var(--navy);
-        }
-
         /* ==========================================
-           6. BUSINESS INFO (DARK NAVY CARD) & FOOTER
+           SECTION 5: BUSINESS INFO & SECTION 6: FOOTER
            ========================================== */
         .business-card {
             background-color: var(--navy);
@@ -909,7 +920,7 @@
 
         .info-row--bordered {
             padding-bottom: 0.875rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
         }
 
         .info-meta {
@@ -917,34 +928,21 @@
         }
 
         .info-label {
-            font-family: var(--font-display);
             font-size: 0.625rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.12em;
-            color: var(--sky-light);
-        }
-
-        html[lang="ml"] .info-label {
-            text-transform: none;
-            letter-spacing: 0.01em;
-            font-size: 0.6875rem;
+            color: var(--text-on-dark-muted);
         }
 
         .info-value {
             font-size: 0.875rem;
-            font-weight: 500;
-            color: #F1F5F9;
+            font-weight: 600;
+            color: #FFFFFF;
             margin-top: 0.125rem;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
-        }
-
-        .info-value--mono {
-            font-family: var(--font-mono);
-            font-weight: 600;
-            color: #FFFFFF;
         }
 
         .btn-copy {
@@ -953,9 +951,8 @@
             padding: 0.375rem 0.875rem;
             border-radius: var(--radius-btn);
             background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.22);
+            border: 1px solid rgba(255, 255, 255, 0.28);
             color: #FFFFFF;
-            font-family: var(--font-display);
             font-size: 0.75rem;
             font-weight: 600;
             flex-shrink: 0;
@@ -979,7 +976,7 @@
         .footer-text {
             font-size: 0.75rem;
             font-weight: 500;
-            color: var(--text-muted);
+            color: var(--text-footer);
         }
 
         /* ==========================================
@@ -998,11 +995,10 @@
             border-radius: 9999px;
             background-color: var(--navy);
             color: #FFFFFF;
-            font-family: var(--font-display);
             font-size: 0.75rem;
             font-weight: 600;
             box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
-            border: 1px solid rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.2);
             display: flex;
             align-items: center;
             gap: 0.5rem;
@@ -1017,7 +1013,7 @@
         .toast-icon {
             width: 16px;
             height: 16px;
-            color: #38BDF8;
+            color: #FFFFFF;
             flex-shrink: 0;
         }
 
@@ -1029,7 +1025,11 @@
                 padding: 2.5rem 1rem;
             }
 
-            .hero-maritime {
+            .hero-top-band {
+                padding: 1.25rem 1.5rem 1.5rem;
+            }
+
+            .hero-bottom-band {
                 padding: 1.5rem 1.5rem 1.75rem;
             }
 
@@ -1062,7 +1062,8 @@
                 padding: 0.5rem 1rem;
             }
 
-            .btn-maritime {
+            .btn-full {
+                width: 100%;
                 min-height: 40px;
             }
 
@@ -1077,196 +1078,137 @@
     <!-- Main Mobile-First Corporate Container (max-width 440px) -->
     <main class="card-shell">
 
-        <!-- Sleek 4px Top Corporate Accent Bar -->
+        <!-- 4px Brand Crimson-to-Navy Corporate Accent Bar -->
         <div class="top-accent-bar" aria-hidden="true"></div>
 
         <!-- ==========================================
-             1. CORPORATE MARITIME HERO HEADER
+             SPLIT HERO HEADER
              ========================================== -->
-        <header class="hero-maritime">
+        <header>
+            <!-- TOP BAND: Pure White Surface (Unboxed Logo + Language Toggle) -->
+            <div class="hero-top-band">
+                <div class="hero-topbar">
+                    <div class="eyebrow-wrap">
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                        <span class="eyebrow-text" data-i18n="eyebrow">Marine &amp; Commercial Fishing Supplies</span>
+                    </div>
 
-            <!-- Top Row: Eyebrow Pill + EN/ML Language Toggle -->
-            <div class="hero-topbar">
-                <div class="eyebrow-pill">
-                    <span class="eyebrow-dot" aria-hidden="true"></span>
-                    <span class="eyebrow-text" data-i18n="eyebrow">Marine &amp; Fishing Supplies</span>
+                    <div class="lang-toggle" role="group" aria-label="Language toggle">
+                        <button type="button" id="lang-en" class="lang-btn" aria-pressed="true" onclick="setLanguage('en')">EN</button>
+                        <button type="button" id="lang-ml" class="lang-btn" aria-pressed="false" onclick="setLanguage('ml')">മല</button>
+                    </div>
                 </div>
 
-                <div class="lang-toggle" role="group" aria-label="Language toggle">
-                    <button type="button" id="lang-en" class="lang-btn" aria-pressed="true" onclick="setLanguage('en')">EN</button>
-                    <button type="button" id="lang-ml" class="lang-btn" aria-pressed="false" onclick="setLanguage('ml')">മല</button>
-                </div>
-            </div>
+                <!-- Unboxed Logo directly on Pure White -->
+                <div class="logo-stage">
+                    <picture id="brand-logo-picture" class="logo-picture">
+                        <source srcset="./sagara-logo.webp" type="image/webp">
+                        <img src="./sagara-logo.png" alt="Sagara Nets &amp; Accessories logo" class="logo-img"
+                            onerror="document.getElementById('brand-logo-picture').classList.add('hidden'); document.getElementById('brand-logo-fallback').classList.remove('hidden');">
+                    </picture>
 
-            <!-- Elevated Pure-White Logo Plate -->
-            <div class="logo-plate">
-                <picture id="brand-logo-picture" class="logo-picture">
-                    <source srcset="./sagara-logo.webp" type="image/webp">
-                    <img src="./sagara-logo.png" alt="Sagara Nets &amp; Accessories logo" class="logo-img"
-                        onerror="document.getElementById('brand-logo-picture').classList.add('hidden'); document.getElementById('brand-logo-fallback').classList.remove('hidden');">
-                </picture>
-
-                <!-- Clean Minimalist SVG + Lockup Fallback -->
-                <div id="brand-logo-fallback" class="logo-fallback hidden">
-                    <svg class="logo-fallback-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <rect x="2" y="2" width="44" height="44" rx="12" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
-                        <path d="M24 9L38 24L24 39L10 24L24 9Z" stroke="#B91C1C" stroke-width="2" stroke-linejoin="round"/>
-                        <path d="M17 16.5L31 31.5M31 16.5L17 31.5" stroke="#B91C1C" stroke-width="1.75" stroke-linecap="round"/>
-                        <circle cx="24" cy="24" r="2.75" fill="#0B1E36"/>
-                    </svg>
-                    <div>
-                        <span class="logo-fallback-title">SAGARA</span>
-                        <span class="logo-fallback-sub">Nets &amp; Accessories</span>
+                    <!-- Minimalist SVG + Typographic Lockup Fallback -->
+                    <div id="brand-logo-fallback" class="logo-fallback hidden">
+                        <svg class="logo-fallback-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <rect x="2" y="2" width="44" height="44" rx="12" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+                            <path d="M24 9L38 24L24 39L10 24L24 9Z" stroke="#B91C1C" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M17 16.5L31 31.5M31 16.5L17 31.5" stroke="#B91C1C" stroke-width="1.75" stroke-linecap="round"/>
+                            <circle cx="24" cy="24" r="2.75" fill="#0B1E36"/>
+                        </svg>
+                        <div>
+                            <span class="logo-fallback-title">SAGARA</span>
+                            <span class="logo-fallback-sub">Nets &amp; Accessories</span>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Company Name & Tagline -->
-            <div class="hero-identity">
-                <h1 class="company-name" data-i18n="companyName">SAGARA NETS &amp; ACCESSORIES</h1>
-                <p class="company-tagline" data-i18n="tagline">
-                    North Malabar’s leading supplier of world-class imported and domestic fishing equipment.
-                </p>
-            </div>
+            <!-- 2px Brand Crimson Divider -->
+            <div class="hero-divider" aria-hidden="true"></div>
 
-            <!-- Authorized All-Kerala Dealer Spotlight (Janatha Fishnet) -->
-            <div class="dealer-spotlight">
-                <div class="dealer-badge">
-                    <svg class="dealer-badge-icon" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                    </svg>
-                    <span class="dealer-badge-text" data-i18n="dealerBadge">Authorized All-Kerala Dealer</span>
+            <!-- BOTTOM BAND: Deep Ocean Navy Identity, Credibility Strip, Spotlight & Actions -->
+            <div class="hero-bottom-band">
+                <div class="hero-identity">
+                    <h1 class="company-name" data-i18n="companyName">SAGARA NETS &amp; ACCESSORIES</h1>
+                    <p class="company-tagline" data-i18n="tagline">
+                        North Malabar’s leading supplier of world-class imported and domestic fishing equipment.
+                    </p>
                 </div>
 
-                <div class="dealer-logo-plate">
-                    <img id="janatha-logo-img" src="./suppliers/jt.jpg" alt="Janatha Fishnet — Tough Nets for Rough Waters"
-                        class="dealer-logo-img"
-                        onerror="this.classList.add('hidden'); document.getElementById('janatha-logo-fallback').classList.remove('hidden');">
-                    <div id="janatha-logo-fallback" class="dealer-logo-fallback hidden">
-                        <span class="dealer-fallback-brand">
-                            <span class="dealer-fallback-blue">Janatha</span>
-                            <span class="dealer-fallback-pink">Fishnet</span>
-                        </span>
+                <!-- 3-Column Credibility Strip -->
+                <div class="credibility-strip" aria-label="Business Highlights">
+                    <div class="cred-col">
+                        <span class="cred-primary tabular-nums" data-i18n="cred1Top">3 Branches</span>
+                        <span class="cred-secondary" data-i18n="cred1Sub">North Malabar</span>
+                    </div>
+                    <div class="cred-col">
+                        <span class="cred-primary" data-i18n="cred2Top">Wholesale</span>
+                        <span class="cred-secondary" data-i18n="cred2Sub">&amp; Retail</span>
+                    </div>
+                    <div class="cred-col">
+                        <span class="cred-primary" data-i18n="cred3Top">All-Kerala</span>
+                        <span class="cred-secondary" data-i18n="cred3Sub">Supply</span>
                     </div>
                 </div>
 
-                <p class="dealer-slogan" data-i18n="dealerSlogan">Tough Nets for Rough Waters</p>
-            </div>
-
-            <!-- Primary Quick Action Buttons -->
-            <div class="hero-actions">
-                <button type="button" onclick="downloadVCard()" class="btn btn-hero-primary">
-                    <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"></path>
-                    </svg>
-                    <span data-i18n="saveContact">Save Contact</span>
-                </button>
-
-                <div class="hero-actions-row">
-                    <a href="mailto:sagaramahe2022@gmail.com" class="btn btn-hero-secondary">
-                        <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                <!-- Authorized All-Kerala Dealer Spotlight Card (Janatha Fishnet) -->
+                <div class="dealer-spotlight">
+                    <div class="dealer-badge">
+                        <svg class="dealer-badge-icon" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                         </svg>
-                        <span data-i18n="emailUs">Email Us</span>
-                    </a>
+                        <span class="dealer-badge-text" data-i18n="dealerBadge">Authorized All-Kerala Dealer</span>
+                    </div>
 
-                    <button type="button" onclick="shareCard()" class="btn btn-hero-secondary">
-                        <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
+                    <div class="dealer-logo-wrap">
+                        <img id="janatha-logo-img" src="./suppliers/jt.jpg" alt="Janatha Fishnet — Tough Nets for Rough Waters"
+                            class="dealer-logo-img"
+                            onerror="this.classList.add('hidden'); document.getElementById('janatha-logo-fallback').classList.remove('hidden');">
+                        <div id="janatha-logo-fallback" class="dealer-logo-fallback hidden">
+                            <span class="dealer-fallback-brand">
+                                <span class="dealer-fallback-navy">Janatha</span>
+                                <span class="dealer-fallback-crimson">Fishnet</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <p class="dealer-slogan" data-i18n="dealerSlogan">Tough Nets for Rough Waters</p>
+                </div>
+
+                <!-- Primary Quick Actions -->
+                <div class="hero-actions">
+                    <button type="button" onclick="downloadVCard()" class="btn btn-hero-primary">
+                        <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"></path>
                         </svg>
-                        <span data-i18n="shareCard">Share Card</span>
+                        <span data-i18n="saveContact">Save Contact</span>
                     </button>
+
+                    <div class="hero-actions-row">
+                        <a href="mailto:sagaramahe2022@gmail.com" class="btn btn-hero-secondary">
+                            <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span data-i18n="emailUs">Email Us</span>
+                        </a>
+
+                        <button type="button" onclick="shareCard()" class="btn btn-hero-secondary">
+                            <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
+                            </svg>
+                            <span data-i18n="shareCard">Share Card</span>
+                        </button>
+                    </div>
                 </div>
             </div>
         </header>
 
         <!-- ==========================================
-             2. ALSO STOCKING INFINITE MARQUEE
-             ========================================== -->
-        <section aria-label="Also Stocking Brands" class="marquee-section">
-            <div class="marquee-header">
-                <h2 class="marquee-title" data-i18n="alsoStocking">Also Stocking</h2>
-                <span class="marquee-subtitle" data-i18n="genuineGear">Genuine Marine Gear</span>
-            </div>
-
-            <div class="marquee-viewport" tabindex="0" aria-label="Scrolling list of supplier logos">
-                <div class="marquee-track">
-                    <div id="marquee-group-primary" class="marquee-group"></div>
-                    <div id="marquee-group-duplicate" class="marquee-group" aria-hidden="true"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==========================================
-             MAIN CONTENT SECTIONS
+             UPPER CONTENT: DIRECT CONTACTS & WHAT WE SUPPLY
              ========================================== -->
         <div class="content-stack">
 
-            <!-- ==========================================
-                 3. COMPACT "WHAT WE SUPPLY" STRIP
-                 ========================================== -->
-            <section class="section-card">
-                <div class="section-header">
-                    <h2 class="section-title" data-i18n="whatWeSupply">What We Supply</h2>
-                    <span class="section-tag" data-i18n="wholesaleRetail">Wholesale &amp; Retail</span>
-                </div>
-
-                <div class="supply-grid">
-                    <!-- 1. Fishnets -->
-                    <div class="supply-item">
-                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6l16 12M4 18L20 6M12 3v18M3 12h18"></path>
-                        </svg>
-                        <span class="supply-label" data-i18n="supplyNets">Fishnets</span>
-                    </div>
-
-                    <!-- 2. Marine Ropes -->
-                    <div class="supply-item">
-                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 8c2.5-2.5 5.5 2.5 8 0s5.5 2.5 8 0M4 16c2.5-2.5 5.5 2.5 8 0s5.5 2.5 8 0"></path>
-                        </svg>
-                        <span class="supply-label" data-i18n="supplyRopes">Marine Ropes</span>
-                    </div>
-
-                    <!-- 3. Twines & Yarns -->
-                    <div class="supply-item">
-                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                            <circle cx="12" cy="12" r="7"></circle>
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 8.5l7 7M15.5 8.5l-7 7"></path>
-                        </svg>
-                        <span class="supply-label" data-i18n="supplyTwines">Twines &amp; Yarns</span>
-                    </div>
-
-                    <!-- 4. Floats & Sinkers -->
-                    <div class="supply-item">
-                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                            <circle cx="12" cy="12" r="8"></circle>
-                            <circle cx="12" cy="12" r="3"></circle>
-                        </svg>
-                        <span class="supply-label" data-i18n="supplyFloats">Floats &amp; Sinkers</span>
-                    </div>
-
-                    <!-- 5. Marine Paints -->
-                    <div class="supply-item">
-                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3.5C12 3.5 6 10.2 6 14.5a6 6 0 0012 0C18 10.2 12 3.5 12 3.5z"></path>
-                        </svg>
-                        <span class="supply-label" data-i18n="supplyPaints">Marine Paints</span>
-                    </div>
-
-                    <!-- 6. Net Accessories -->
-                    <div class="supply-item">
-                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v14m0 0l-5-4m5 4l5-4M9 6h6"></path>
-                        </svg>
-                        <span class="supply-label" data-i18n="supplyAccessories">Net Accessories</span>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ==========================================
-                 4. DIRECT CONTACTS SECTION
-                 ========================================== -->
+            <!-- SECTION 1: DIRECT CONTACTS (IMMEDIATELY BELOW HERO) -->
             <section class="section-card">
                 <div class="section-header">
                     <h2 class="section-title" data-i18n="directContacts">Direct Contacts</h2>
@@ -1278,7 +1220,7 @@
                     <div class="contact-row contact-row--bordered">
                         <div>
                             <p class="contact-name" data-i18n="contactAswin">Aswin</p>
-                            <p class="contact-number">+91 90374 51799</p>
+                            <p class="contact-number tabular-nums">+91 90374 51799</p>
                         </div>
                         <div class="action-group">
                             <a href="tel:+919037451799" aria-label="Call Aswin" class="btn btn-navy">
@@ -1302,7 +1244,7 @@
                     <div class="contact-row contact-row--bordered">
                         <div>
                             <p class="contact-name" data-i18n="contactZemir">Zemir</p>
-                            <p class="contact-number">+91 62382 95620</p>
+                            <p class="contact-number tabular-nums">+91 62382 95620</p>
                         </div>
                         <div class="action-group">
                             <a href="tel:+916238295620" aria-label="Call Zemir" class="btn btn-navy">
@@ -1326,7 +1268,7 @@
                     <div class="contact-row">
                         <div>
                             <p class="contact-name" data-i18n="officeLandline">Office Landline</p>
-                            <p class="contact-number">0490 2551500</p>
+                            <p class="contact-number tabular-nums">0490 2551500</p>
                         </div>
                         <a href="tel:04902551500" aria-label="Call Office Landline" class="btn btn-outline">
                             <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
@@ -1338,9 +1280,90 @@
                 </div>
             </section>
 
-            <!-- ==========================================
-                 5. OUR BRANCHES SECTION
-                 ========================================== -->
+            <!-- SECTION 2: WHAT WE SUPPLY -->
+            <section class="section-card">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="whatWeSupply">What We Supply</h2>
+                    <span class="section-tag" data-i18n="coreRange">Core Range</span>
+                </div>
+
+                <div class="supply-grid">
+                    <!-- 1. Fishnets -->
+                    <div class="supply-item">
+                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6l16 12M4 18L20 6M12 3v18M3 12h18"></path>
+                        </svg>
+                        <span class="supply-label" data-i18n="supplyNets">Fishnets</span>
+                    </div>
+
+                    <!-- 2. Marine Ropes & Twines -->
+                    <div class="supply-item">
+                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 8c2.5-2.5 5.5 2.5 8 0s5.5 2.5 8 0M4 16c2.5-2.5 5.5 2.5 8 0s5.5 2.5 8 0"></path>
+                        </svg>
+                        <span class="supply-label" data-i18n="supplyRopes">Marine Ropes &amp; Twines</span>
+                    </div>
+
+                    <!-- 3. Floats & Sinkers -->
+                    <div class="supply-item">
+                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="8"></circle>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                        <span class="supply-label" data-i18n="supplyFloats">Floats &amp; Sinkers</span>
+                    </div>
+
+                    <!-- 4. Marine Paints -->
+                    <div class="supply-item">
+                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3.5C12 3.5 6 10.2 6 14.5a6 6 0 0012 0C18 10.2 12 3.5 12 3.5z"></path>
+                        </svg>
+                        <span class="supply-label" data-i18n="supplyPaints">Marine Paints</span>
+                    </div>
+
+                    <!-- 5. Net Accessories -->
+                    <div class="supply-item">
+                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v14m0 0l-5-4m5 4l5-4M9 6h6"></path>
+                        </svg>
+                        <span class="supply-label" data-i18n="supplyAccessories">Net Accessories</span>
+                    </div>
+
+                    <!-- 6. Fishing Hardware -->
+                    <div class="supply-item">
+                        <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path>
+                        </svg>
+                        <span class="supply-label" data-i18n="supplyHardware">Fishing Hardware</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ==========================================
+             SECTION 3: FULL-BLEED SUPPLIERS MARQUEE
+             ========================================== -->
+        <section aria-label="Trusted Brands and Suppliers" class="marquee-section">
+            <div class="marquee-header">
+                <h2 class="marquee-title" data-i18n="trustedBrands">Trusted Brands &amp; Suppliers</h2>
+                <span class="marquee-subtitle" data-i18n="alsoStocking">Also Stocking</span>
+            </div>
+
+            <div class="marquee-viewport" tabindex="0" aria-label="Scrolling list of supplier logos">
+                <div class="marquee-track">
+                    <div id="marquee-group-primary" class="marquee-group"></div>
+                    <div id="marquee-group-duplicate" class="marquee-group" aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             LOWER CONTENT: BRANCHES, BUSINESS INFO & FOOTER
+             ========================================== -->
+        <div class="content-stack">
+
+            <!-- SECTION 4: OUR BRANCHES -->
             <section class="section-card">
                 <div class="section-header">
                     <h2 class="section-title" data-i18n="ourBranches">Our Branches</h2>
@@ -1365,7 +1388,7 @@
                         </p>
                         <div class="branch-ho-action">
                             <a href="https://www.google.com/maps/search/?api=1&amp;query=Sagara+Nets+and+Accessories+Old+Fish+Market+Main+Road+Mahe"
-                                target="_blank" rel="noopener noreferrer" class="btn btn-maritime">
+                                target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-full">
                                 <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
                                 </svg>
@@ -1408,15 +1431,13 @@
                 </div>
             </section>
 
-            <!-- ==========================================
-                 6. BUSINESS INFO SECTION (DARK NAVY CARD)
-                 ========================================== -->
+            <!-- SECTION 5: BUSINESS INFO (DEEP NAVY GROUNDING CARD) -->
             <section class="business-card">
                 <!-- GSTIN Row -->
                 <div class="info-row info-row--bordered">
                     <div class="info-meta">
                         <p class="info-label">GSTIN</p>
-                        <p class="info-value info-value--mono">34ATYPV7095F1ZP</p>
+                        <p class="info-value tabular-nums">34ATYPV7095F1ZP</p>
                     </div>
                     <button type="button" onclick="copyText('34ATYPV7095F1ZP', 'toastGstinCopied')" class="btn-copy">
                         <span data-i18n="copy">Copy</span>
@@ -1435,9 +1456,7 @@
                 </div>
             </section>
 
-            <!-- ==========================================
-                 7. FOOTER
-                 ========================================== -->
+            <!-- SECTION 6: FOOTER -->
             <footer class="site-footer">
                 <p class="footer-text" data-i18n="footerCopyright">&copy; Sagara Nets &amp; Accessories</p>
             </footer>
@@ -1445,7 +1464,7 @@
         </div>
     </main>
 
-    <!-- Custom Toast Notification -->
+    <!-- Custom Accessible Toast Notification (No alert()) -->
     <div id="toast" role="status" aria-live="polite">
         <svg class="toast-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
@@ -1459,10 +1478,10 @@
     <script>
         /**
          * Single source of truth for supplier logos.
-         * Add, reorder, or remove entries here—both marquee loops update automatically.
+         * Uncomment or add entries here—both marquee loops update automatically.
          */
         const SUPPLIERS = [
-            // { src: './suppliers/jt.jpg', alt: 'Janatha Fishnet', label: 'Janatha Fishnet' },
+            // { src: './suppliers/jt.jpg', alt: 'Janatha Fishnet', label: 'Janatha Fishnet' }, // Highlighted in Hero
             { src: './suppliers/np.png', alt: 'Net Park', label: 'Net Park' },
             { src: './suppliers/garware_logo.png', alt: 'Garware Technical Fibres', label: 'Garware Technical Fibres' },
             // { src: './suppliers/cfn.png', alt: 'Chidambaram Fishnets', label: 'CFN Fishnets' },
@@ -1478,24 +1497,20 @@
          */
         const TRANSLATIONS = {
             en: {
-                eyebrow: 'Marine & Fishing Supplies',
+                eyebrow: 'Marine & Commercial Fishing Supplies',
                 companyName: 'SAGARA NETS & ACCESSORIES',
                 tagline: 'North Malabar’s leading supplier of world-class imported and domestic fishing equipment.',
+                cred1Top: '3 Branches',
+                cred1Sub: 'North Malabar',
+                cred2Top: 'Wholesale',
+                cred2Sub: '& Retail',
+                cred3Top: 'All-Kerala',
+                cred3Sub: 'Supply',
                 dealerBadge: 'Authorized All-Kerala Dealer',
                 dealerSlogan: 'Tough Nets for Rough Waters',
                 saveContact: 'Save Contact',
                 emailUs: 'Email Us',
                 shareCard: 'Share Card',
-                alsoStocking: 'Also Stocking',
-                genuineGear: 'Genuine Marine Gear',
-                whatWeSupply: 'What We Supply',
-                wholesaleRetail: 'Wholesale & Retail',
-                supplyNets: 'Fishnets',
-                supplyRopes: 'Marine Ropes',
-                supplyTwines: 'Twines & Yarns',
-                supplyFloats: 'Floats & Sinkers',
-                supplyPaints: 'Marine Paints',
-                supplyAccessories: 'Net Accessories',
                 directContacts: 'Direct Contacts',
                 oneTapConnect: 'One-Tap Connect',
                 contactAswin: 'Aswin',
@@ -1504,6 +1519,16 @@
                 call: 'Call',
                 whatsapp: 'WhatsApp',
                 callOffice: 'Call Office',
+                whatWeSupply: 'What We Supply',
+                coreRange: 'Core Range',
+                supplyNets: 'Fishnets',
+                supplyRopes: 'Marine Ropes & Twines',
+                supplyFloats: 'Floats & Sinkers',
+                supplyPaints: 'Marine Paints',
+                supplyAccessories: 'Net Accessories',
+                supplyHardware: 'Fishing Hardware',
+                trustedBrands: 'Trusted Brands & Suppliers',
+                alsoStocking: 'Also Stocking',
                 ourBranches: 'Our Branches',
                 northMalabar: 'North Malabar',
                 branchMahe: 'Mahe',
@@ -1530,21 +1555,17 @@
                 eyebrow: 'മത്സ്യബന്ധന സാമഗ്രികൾ',
                 companyName: 'സാഗര നെറ്റ്സ് & അക്സസറീസ്',
                 tagline: 'ലോകോത്തര ഇറക്കുമതി ചെയ്തതും ആഭ്യന്തരവുമായ മത്സ്യബന്ധന ഉപകരണങ്ങളുടെ വടക്കൻ മലബാറിലെ മുൻനിര വിതരണക്കാർ.',
-                dealerBadge: 'അംഗീകൃത ഓൾ-കേരള ഡീലർ',
+                cred1Top: '3 ശാഖകൾ',
+                cred1Sub: 'വടക്കൻ മലബാർ',
+                cred2Top: 'ഹോൾസെയിൽ',
+                cred2Sub: '& റീട്ടെയിൽ',
+                cred3Top: 'ഓൾ-കേരള',
+                cred3Sub: 'വിതരണം',
+                dealerBadge: 'ഓൾ-കേരള അംഗീകൃത ഡീലർ',
                 dealerSlogan: 'പ്രക്ഷുബ്ധമായ കടലിന് കരുത്തുറ്റ വലകൾ',
                 saveContact: 'കോൺടാക്റ്റ് സേവ് ചെയ്യുക',
                 emailUs: 'ഇമെയിൽ',
                 shareCard: 'ഷെയർ ചെയ്യുക',
-                alsoStocking: 'മറ്റ് പ്രമുഖ ബ്രാൻഡുകൾ',
-                genuineGear: 'ഒറിജിനൽ ഉൽപ്പന്നങ്ങൾ',
-                whatWeSupply: 'ഞങ്ങളുടെ ഉൽപ്പന്നങ്ങൾ',
-                wholesaleRetail: 'ഹോൾസെയിൽ & റീട്ടെയിൽ',
-                supplyNets: 'മത്സ്യബന്ധന വലകൾ',
-                supplyRopes: 'മറൈൻ കയറുകൾ',
-                supplyTwines: 'നൂലുകളും ട്വൈനുകളും',
-                supplyFloats: 'ഫ്ലോട്ടുകളും സിങ്കറുകളും',
-                supplyPaints: 'മറൈൻ പെയിന്റുകൾ',
-                supplyAccessories: 'അനുബന്ധ സാമഗ്രികൾ',
                 directContacts: 'നേരിട്ട് ബന്ധപ്പെടുക',
                 oneTapConnect: 'ഒറ്റ ക്ലിക്കിൽ',
                 contactAswin: 'അശ്വിൻ',
@@ -1553,6 +1574,16 @@
                 call: 'വിളിക്കുക',
                 whatsapp: 'വാട്സ്ആപ്പ്',
                 callOffice: 'ഓഫീസിലേക്ക് വിളിക്കുക',
+                whatWeSupply: 'ഞങ്ങളുടെ ഉൽപ്പന്നങ്ങൾ',
+                coreRange: 'പ്രധാന ഇനങ്ങൾ',
+                supplyNets: 'മത്സ്യബന്ധന വലകൾ',
+                supplyRopes: 'മറൈൻ കയറുകളും നൂലുകളും',
+                supplyFloats: 'ഫ്ലോട്ടുകളും സിങ്കറുകളും',
+                supplyPaints: 'മറൈൻ പെയിന്റുകൾ',
+                supplyAccessories: 'വല അനുബന്ധ സാമഗ്രികൾ',
+                supplyHardware: 'ഫിഷിംഗ് ഹാർഡ്‌വെയർ',
+                trustedBrands: 'പ്രമുഖ ബ്രാൻഡുകൾ',
+                alsoStocking: 'മറ്റ് വിതരണക്കാർ',
                 ourBranches: 'ഞങ്ങളുടെ ശാഖകൾ',
                 northMalabar: 'വടക്കൻ മലബാർ',
                 branchMahe: 'മാഹി',
@@ -1592,13 +1623,11 @@
 
             document.documentElement.lang = lang;
 
-            // Update toggle button pressed states
             const enBtn = document.getElementById('lang-en');
             const mlBtn = document.getElementById('lang-ml');
             if (enBtn) enBtn.setAttribute('aria-pressed', String(lang === 'en'));
             if (mlBtn) mlBtn.setAttribute('aria-pressed', String(lang === 'ml'));
 
-            // Update all translatable text nodes
             document.querySelectorAll('[data-i18n]').forEach((el) => {
                 const key = el.getAttribute('data-i18n');
                 if (dict[key]) {
@@ -1606,14 +1635,12 @@
                 }
             });
 
-            // Update pre-filled WhatsApp enquiry links
             const encodedMsg = encodeURIComponent(dict.waPrefill);
             document.querySelectorAll('[data-wa-number]').forEach((link) => {
                 const num = link.getAttribute('data-wa-number');
                 link.href = 'https://wa.me/' + num + '?text=' + encodedMsg;
             });
 
-            // Persist selection safely
             try {
                 localStorage.setItem('sagara_lang', lang);
             } catch (err) {
@@ -1685,26 +1712,36 @@
         }
 
         /**
-         * Copies text to the clipboard using execCommand fallback for broad compatibility.
+         * Copies text to the clipboard using Clipboard API with execCommand fallback.
          * @param {string} text - String to copy.
          * @param {string} successKey - Translation key for toast feedback.
          */
         function copyText(text, successKey) {
-            try {
-                const textArea = document.createElement('textarea');
-                textArea.value = text;
-                textArea.setAttribute('readonly', '');
-                textArea.style.position = 'fixed';
-                textArea.style.top = '-9999px';
-                textArea.style.left = '-9999px';
-                document.body.appendChild(textArea);
-                textArea.select();
-                textArea.setSelectionRange(0, 99999);
-                const successful = document.execCommand('copy');
-                document.body.removeChild(textArea);
-                showToast(successful ? (successKey || 'toastLinkCopied') : 'toastCopyFailed');
-            } catch (err) {
-                showToast('toastCopyFailed');
+            const fallbackCopy = () => {
+                try {
+                    const textArea = document.createElement('textarea');
+                    textArea.value = text;
+                    textArea.setAttribute('readonly', '');
+                    textArea.style.position = 'fixed';
+                    textArea.style.top = '-9999px';
+                    textArea.style.left = '-9999px';
+                    document.body.appendChild(textArea);
+                    textArea.select();
+                    textArea.setSelectionRange(0, 99999);
+                    const successful = document.execCommand('copy');
+                    document.body.removeChild(textArea);
+                    showToast(successful ? (successKey || 'toastLinkCopied') : 'toastCopyFailed');
+                } catch (err) {
+                    showToast('toastCopyFailed');
+                }
+            };
+
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text)
+                    .then(() => showToast(successKey || 'toastLinkCopied'))
+                    .catch(() => fallbackCopy());
+            } else {
+                fallbackCopy();
             }
         }
 
@@ -1713,7 +1750,7 @@
          */
         function shareCard() {
             const shareData = {
-                title: 'Sagara Nets & Accessories — Digital Contact Card',
+                title: 'Sagara Nets & Accessories — Official Digital Contact Card',
                 text: 'Sagara Nets & Accessories — All-Kerala Dealer for Janatha Fishnet. Branches in Mahe, Nileshwar & Koyilandy.',
                 url: window.location.href
             };
