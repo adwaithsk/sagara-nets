@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Sagara Nets &amp; Accessories — Official Digital Contact Card</title>
     <meta name="description" content="Sagara Nets &amp; Accessories — North Malabar’s leading supplier of world-class imported and domestic fishing equipment. All-Kerala Dealer for Janatha Fishnet.">
 
-    <!-- Mobile Browser Theme Color -->
-    <meta name="theme-color" content="#0B1E36">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <!-- Mobile Browser Theme Color (Matches Pure-White Top Hero Band) -->
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
 
     <!-- Favicon (Inline SVG) & Apple Touch Icon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B1E36'/%3E%3Cpath d='M32 12L52 32L32 52L12 32Z' fill='none' stroke='%23B91C1C' stroke-width='4.5' stroke-linejoin='round'/%3E%3Cpath d='M22 22L42 42M42 22L22 42' stroke='%23FFFFFF' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%23FFFFFF'/%3E%3C/svg%3E">
@@ -28,10 +28,10 @@
     <meta name="twitter:description" content="All-Kerala Dealer for Janatha Fishnet. Branches in Mahe, Nileshwar &amp; Koyilandy.">
     <meta name="twitter:image" content="https://sagaranets.pages.dev/sagara-logo.png">
 
-    <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Malayalam ONLY -->
+    <!-- Google Fonts: Plus Jakarta Sans (500-800) & Noto Sans Malayalam (500-700) ONLY -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
         /* ==========================================
@@ -47,9 +47,8 @@
             --whatsapp: #15803D;
             --whatsapp-hover: #166534;
 
-            --bg-page-top: #F1F5F9;
-            --bg-page-bottom: #E2E8F0;
-            --surface-main: #F8FAFC;
+            --bg-desktop: #E2E8F0;
+            --surface-main: #F1F5F9;
             --surface-card: #FFFFFF;
             --surface-subtle: #F1F5F9;
 
@@ -66,7 +65,7 @@
             --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
             --radius-card: 1rem;
             --radius-btn: 0.75rem;
-            --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-fast: 140ms cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         /* ==========================================
@@ -91,13 +90,15 @@
         html[lang="ml"] .section-tag,
         html[lang="ml"] .ho-badge,
         html[lang="ml"] .info-label,
-        html[lang="ml"] .marquee-subtitle {
+        html[lang="ml"] .marquee-subtitle,
+        html[lang="ml"] .cred-primary,
+        html[lang="ml"] .cred-secondary {
             letter-spacing: 0 !important;
             text-transform: none !important;
         }
 
         /* ==========================================
-           BASE RESET
+           BASE RESET & MOBILE-FIRST LOCKS
            ========================================== */
         *, *::before, *::after {
             box-sizing: border-box;
@@ -107,6 +108,7 @@
 
         html {
             line-height: 1.5;
+            overflow-x: hidden;
             -webkit-text-size-adjust: 100%;
             -webkit-tap-highlight-color: transparent;
         }
@@ -114,14 +116,19 @@
         body {
             font-family: var(--font-sans);
             color: var(--text-primary);
-            background-color: var(--bg-page-bottom);
-            background-image: linear-gradient(180deg, var(--bg-page-top) 0%, var(--bg-page-bottom) 100%);
+            background-color: var(--surface-main);
             min-height: 100vh;
+            overflow-x: hidden;
             display: flex;
             justify-content: center;
-            padding: 1rem 0.75rem;
+            padding: 0;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
+        }
+
+        a, button {
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
         }
 
         a {
@@ -156,32 +163,27 @@
         }
 
         /* ==========================================
-           MAIN CONTAINER & TOP ACCENT BAR
+           MAIN CONTAINER (FULL-BLEED ON MOBILE)
            ========================================== */
         .card-shell {
             width: 100%;
-            max-width: 440px;
             background-color: var(--surface-main);
-            border-radius: 1.5rem;
             overflow: hidden;
-            box-shadow: 0 24px 60px -15px rgba(11, 30, 54, 0.22);
-            border: 1px solid var(--border-card);
             align-self: flex-start;
         }
 
         .top-accent-bar {
-            height: 4px;
+            height: 3px;
             width: 100%;
             background: linear-gradient(90deg, var(--crimson) 0%, var(--navy) 100%);
         }
 
         /* ==========================================
-           1. SPLIT HERO HEADER
+           1. TIGHT ABOVE-THE-FOLD SPLIT HERO
            ========================================== */
-        /* TOP BAND: Pure White Surface (Unboxed Logo) */
         .hero-top-band {
             background-color: var(--surface-card);
-            padding: 1.125rem 1.25rem 1.5rem;
+            padding: calc(0.75rem + env(safe-area-inset-top)) 1rem 1rem;
         }
 
         .hero-topbar {
@@ -189,13 +191,13 @@
             align-items: center;
             justify-content: space-between;
             gap: 0.5rem;
-            margin-bottom: 1.25rem;
+            margin-bottom: 0.875rem;
         }
 
         .eyebrow-wrap {
             display: inline-flex;
             align-items: center;
-            gap: 0.45rem;
+            gap: 0.4rem;
             min-width: 0;
         }
 
@@ -210,7 +212,7 @@
         .eyebrow-text {
             font-size: 0.625rem;
             font-weight: 700;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.08em;
             text-transform: uppercase;
             color: var(--text-secondary);
             white-space: nowrap;
@@ -218,7 +220,7 @@
             text-overflow: ellipsis;
         }
 
-        /* Compact EN | മല Language Toggle */
+        /* Compact EN | മല Language Toggle (Min 38px Tap Height) */
         .lang-toggle {
             display: inline-flex;
             align-items: center;
@@ -226,14 +228,15 @@
             border: 1px solid var(--border-card);
             border-radius: 9999px;
             padding: 2px;
+            min-height: 38px;
             flex-shrink: 0;
         }
 
         .lang-btn {
-            font-size: 0.6875rem;
+            font-size: 0.75rem;
             font-weight: 700;
-            padding: 0.35rem 0.65rem;
-            min-height: 30px;
+            padding: 0.4rem 0.75rem;
+            min-height: 32px;
             border-radius: 9999px;
             color: var(--text-secondary);
             transition: background-color var(--transition-fast), color var(--transition-fast);
@@ -246,16 +249,12 @@
             box-shadow: 0 1px 2px rgba(11, 30, 54, 0.25);
         }
 
-        .lang-btn:not([aria-pressed="true"]):hover {
-            color: var(--navy);
-        }
-
-        /* Unboxed Logo Stage */
+        /* Unboxed Logo Stage (Max 76px Height for Tight Above-the-Fold) */
         .logo-stage {
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 0.25rem 0.5rem;
+            padding: 0.125rem 0.25rem;
         }
 
         .logo-picture {
@@ -265,7 +264,7 @@
         }
 
         .logo-img {
-            max-height: 112px;
+            max-height: 76px;
             width: auto;
             max-width: 100%;
             height: auto;
@@ -274,22 +273,22 @@
 
         .logo-fallback {
             width: 100%;
-            padding: 0.5rem 0.25rem;
+            padding: 0.25rem 0;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 0.875rem;
+            gap: 0.75rem;
         }
 
         .logo-fallback-icon {
-            width: 46px;
-            height: 46px;
+            width: 42px;
+            height: 42px;
             flex-shrink: 0;
         }
 
         .logo-fallback-title {
             display: block;
-            font-size: 1.25rem;
+            font-size: 1.2rem;
             font-weight: 800;
             letter-spacing: -0.02em;
             color: var(--navy);
@@ -314,7 +313,7 @@
             background-color: var(--crimson);
         }
 
-        /* BOTTOM BAND: Deep Ocean Navy with Geometric Net Mesh */
+        /* LOWER BAND: Deep Ocean Navy with Geometric Net Mesh */
         .hero-bottom-band {
             background-color: var(--navy);
             background-image:
@@ -323,7 +322,7 @@
                 url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 16L16 0L32 16L16 32Z' fill='none' stroke='%23FFFFFF' stroke-opacity='0.05' stroke-width='1'/%3E%3Ccircle cx='16' cy='0' r='1.1' fill='%23FFFFFF' fill-opacity='0.08'/%3E%3Ccircle cx='0' cy='16' r='1.1' fill='%23FFFFFF' fill-opacity='0.08'/%3E%3C/svg%3E"),
                 linear-gradient(160deg, var(--navy) 0%, var(--navy-mid) 100%);
             color: var(--text-on-dark);
-            padding: 1.5rem 1.25rem 1.75rem;
+            padding: 1.25rem 1rem 1.375rem;
         }
 
         .hero-identity {
@@ -331,39 +330,39 @@
         }
 
         .company-name {
-            font-size: 1.25rem;
+            font-size: clamp(1.2rem, 5.2vw, 1.45rem);
             font-weight: 800;
             letter-spacing: -0.015em;
             color: var(--text-on-dark);
-            line-height: 1.3;
+            line-height: 1.25;
         }
 
         .company-tagline {
-            margin: 0.5rem auto 0;
-            font-size: 0.875rem;
+            margin: 0.375rem auto 0;
+            font-size: 0.8125rem;
             color: var(--text-on-dark-muted);
-            line-height: 1.55;
-            max-width: 350px;
+            line-height: 1.5;
+            max-width: 340px;
         }
 
-        /* 3-Column Credibility Strip */
+        /* Compact 3-Column Credibility Strip */
         .credibility-strip {
-            margin-top: 1.125rem;
+            margin-top: 0.875rem;
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
-            background: rgba(255, 255, 255, 0.07);
-            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.15);
             border-radius: 0.75rem;
-            padding: 0.625rem 0.25rem;
+            padding: 0.5rem 0.125rem;
         }
 
         .cred-col {
             text-align: center;
-            padding: 0.125rem 0.375rem;
+            padding: 0.1rem 0.25rem;
         }
 
         .cred-col + .cred-col {
-            border-left: 1px solid rgba(255, 255, 255, 0.18);
+            border-left: 1px solid rgba(255, 255, 255, 0.15);
         }
 
         .cred-primary {
@@ -371,25 +370,25 @@
             font-size: 0.75rem;
             font-weight: 700;
             color: #FFFFFF;
-            line-height: 1.25;
+            line-height: 1.2;
         }
 
         .cred-secondary {
             display: block;
-            font-size: 0.6875rem;
+            font-size: 0.65rem;
             font-weight: 500;
             color: var(--text-on-dark-muted);
             margin-top: 0.125rem;
-            line-height: 1.25;
+            line-height: 1.2;
         }
 
         /* Authorized All-Kerala Dealer Spotlight (Janatha Fishnet) */
         .dealer-spotlight {
-            margin-top: 1.125rem;
+            margin-top: 0.875rem;
             background-color: #FFFFFF;
             border-radius: var(--radius-card);
-            padding: 0.875rem 1rem;
-            box-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.35);
+            padding: 0.75rem 0.875rem;
+            box-shadow: 0 6px 16px -4px rgba(0, 0, 0, 0.32);
             text-align: center;
         }
 
@@ -397,11 +396,11 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 0.375rem;
-            padding: 0.25rem 0.75rem;
+            gap: 0.35rem;
+            padding: 0.2rem 0.65rem;
             border-radius: 9999px;
             background-color: var(--crimson-soft);
-            border: 1px solid rgba(185, 28, 28, 0.2);
+            border: 1px solid rgba(185, 28, 28, 0.22);
         }
 
         .dealer-badge-icon {
@@ -414,32 +413,32 @@
         .dealer-badge-text {
             font-size: 0.625rem;
             font-weight: 700;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.09em;
             text-transform: uppercase;
             color: var(--crimson-dark);
         }
 
         .dealer-logo-wrap {
-            margin-top: 0.625rem;
+            margin-top: 0.5rem;
             display: flex;
             align-items: center;
             justify-content: center;
         }
 
         .dealer-logo-img {
-            max-height: 54px;
+            max-height: 38px;
             width: auto;
             height: auto;
             object-fit: contain;
         }
 
         .dealer-logo-fallback {
-            padding: 0.125rem 0;
+            padding: 0.1rem 0;
             line-height: 1.2;
         }
 
         .dealer-fallback-brand {
-            font-size: 1.25rem;
+            font-size: 1.15rem;
             font-weight: 800;
             font-style: italic;
             letter-spacing: -0.02em;
@@ -449,29 +448,29 @@
         .dealer-fallback-crimson { color: var(--crimson); }
 
         .dealer-slogan {
-            margin-top: 0.45rem;
+            margin-top: 0.35rem;
             font-size: 0.75rem;
             font-weight: 500;
             font-style: italic;
             color: var(--text-secondary);
         }
 
-        /* Hero Primary Actions */
+        /* Hero Primary Actions (48px Min Height) */
         .hero-actions {
-            margin-top: 1.125rem;
+            margin-top: 0.875rem;
             display: flex;
             flex-direction: column;
-            gap: 0.625rem;
+            gap: 0.5rem;
         }
 
         .hero-actions-row {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 0.625rem;
+            gap: 0.5rem;
         }
 
         /* ==========================================
-           SHARED BUTTON SYSTEM
+           SHARED MOBILE BUTTON SYSTEM (48px TARGETS)
            ========================================== */
         .btn {
             display: inline-flex;
@@ -480,29 +479,28 @@
             gap: 0.45rem;
             font-weight: 600;
             border-radius: var(--radius-btn);
-            min-height: 44px;
+            min-height: 48px;
             padding: 0.625rem 0.875rem;
             transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
         }
 
         .btn:active {
-            transform: scale(0.98);
+            transform: scale(0.97);
         }
 
         .btn-icon {
-            width: 15px;
-            height: 15px;
+            width: 16px;
+            height: 16px;
             flex-shrink: 0;
         }
 
         .btn-hero-primary {
             width: 100%;
-            min-height: 46px;
             background-color: #FFFFFF;
             color: var(--navy);
             font-weight: 700;
-            font-size: 0.875rem;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+            font-size: 0.9375rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
         }
 
         .btn-hero-primary:hover {
@@ -529,8 +527,8 @@
             flex: 1;
             background-color: var(--navy);
             color: #FFFFFF;
-            font-size: 0.75rem;
-            box-shadow: 0 1px 2px rgba(11, 30, 54, 0.16);
+            font-size: 0.8125rem;
+            box-shadow: 0 1px 2px rgba(11, 30, 54, 0.18);
         }
 
         .btn-navy:hover {
@@ -541,8 +539,8 @@
             flex: 1;
             background-color: var(--whatsapp);
             color: #FFFFFF;
-            font-size: 0.75rem;
-            box-shadow: 0 1px 2px rgba(21, 128, 61, 0.18);
+            font-size: 0.8125rem;
+            box-shadow: 0 1px 2px rgba(21, 128, 61, 0.2);
         }
 
         .btn-whatsapp:hover {
@@ -552,9 +550,10 @@
         .btn-outline {
             width: 100%;
             background-color: var(--surface-card);
-            border: 1px solid var(--navy);
+            border: 1.5px solid var(--navy);
             color: var(--navy);
-            font-size: 0.75rem;
+            font-size: 0.8125rem;
+            font-weight: 700;
         }
 
         .btn-outline:hover {
@@ -567,11 +566,11 @@
             background-color: var(--surface-main);
             border: 1px solid var(--border-card);
             color: var(--text-primary);
-            font-size: 0.75rem;
+            font-size: 0.8125rem;
         }
 
         .btn-subtle:hover {
-            background-color: var(--surface-subtle);
+            background-color: #E2E8F0;
             border-color: var(--navy);
         }
 
@@ -583,17 +582,17 @@
            MAIN CONTENT WRAPPER & SHARED CARDS
            ========================================== */
         .content-stack {
-            padding: 1rem;
+            padding: 0.875rem;
             display: flex;
             flex-direction: column;
-            gap: 1rem;
+            gap: 0.875rem;
         }
 
         .section-card {
             background-color: var(--surface-card);
             border-radius: var(--radius-card);
-            padding: 1.25rem;
-            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+            padding: 1.125rem;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
             border: 1px solid var(--border-card);
         }
 
@@ -603,7 +602,7 @@
             justify-content: space-between;
             gap: 0.5rem;
             padding-bottom: 0.75rem;
-            margin-bottom: 1rem;
+            margin-bottom: 0.875rem;
             border-bottom: 1px solid var(--border-divider);
         }
 
@@ -618,7 +617,7 @@
             font-size: 0.625rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.09em;
             color: var(--crimson);
             text-align: right;
         }
@@ -635,12 +634,20 @@
         .contact-row {
             display: flex;
             flex-direction: column;
-            gap: 0.75rem;
+            gap: 0.625rem;
         }
 
         .contact-row--bordered {
             padding-bottom: 1rem;
             border-bottom: 1px solid var(--border-divider);
+        }
+
+        .contact-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 0.5rem;
+            flex-wrap: wrap;
         }
 
         .contact-name {
@@ -649,11 +656,30 @@
             color: var(--text-primary);
         }
 
-        .contact-number {
+        /* Tap-to-copy phone number button */
+        .phone-copy-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
             font-size: 0.875rem;
             font-weight: 600;
             color: var(--text-secondary);
-            margin-top: 0.125rem;
+            padding: 0.25rem 0.5rem;
+            margin: -0.25rem -0.5rem;
+            border-radius: 0.5rem;
+            transition: background-color var(--transition-fast), color var(--transition-fast);
+        }
+
+        .phone-copy-btn:active {
+            background-color: var(--surface-subtle);
+            color: var(--navy);
+        }
+
+        .phone-copy-icon {
+            width: 13px;
+            height: 13px;
+            color: var(--text-secondary);
+            opacity: 0.7;
         }
 
         .action-group {
@@ -699,14 +725,14 @@
            SECTION 3: FULL-BLEED SUPPLIERS MARQUEE
            ========================================== */
         .marquee-section {
-            background-color: var(--surface-subtle);
+            background-color: #FFFFFF;
             border-top: 1px solid var(--border-card);
             border-bottom: 1px solid var(--border-card);
-            padding: 1rem 0;
+            padding: 0.875rem 0 1rem;
         }
 
         .marquee-header {
-            padding: 0 1.25rem;
+            padding: 0 1rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -715,7 +741,7 @@
         }
 
         .marquee-title {
-            font-size: 0.8125rem;
+            font-size: 0.875rem;
             font-weight: 700;
             color: var(--navy);
             letter-spacing: -0.01em;
@@ -725,7 +751,7 @@
             font-size: 0.625rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.09em;
             color: var(--text-secondary);
         }
 
@@ -733,8 +759,8 @@
             position: relative;
             overflow: hidden;
             width: 100%;
-            -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
-            mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%);
         }
 
         .marquee-track {
@@ -748,22 +774,22 @@
             display: flex;
             align-items: center;
             flex-shrink: 0;
-            gap: 0.75rem;
-            padding-right: 0.75rem;
+            gap: 0.625rem;
+            padding-right: 0.625rem;
         }
 
         .marquee-viewport:hover .marquee-track,
-        .marquee-viewport:focus-within .marquee-track {
+        .marquee-viewport:focus-within .marquee-track,
+        .marquee-viewport:active .marquee-track {
             animation-play-state: paused;
         }
 
         .supplier-tile {
-            height: 56px;
-            padding: 0 1rem;
+            height: 52px;
+            padding: 0 0.875rem;
             border-radius: 0.75rem;
-            background-color: #FFFFFF;
+            background-color: var(--surface-main);
             border: 1px solid var(--border-card);
-            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -771,8 +797,8 @@
         }
 
         .supplier-tile img {
-            max-height: 36px;
-            max-width: 132px;
+            max-height: 32px;
+            max-width: 120px;
             width: auto;
             height: auto;
             object-fit: contain;
@@ -781,7 +807,6 @@
         .supplier-fallback {
             font-size: 0.75rem;
             font-weight: 700;
-            letter-spacing: -0.01em;
             color: var(--navy);
             white-space: nowrap;
         }
@@ -797,14 +822,10 @@
                 -webkit-overflow-scrolling: touch;
                 -webkit-mask-image: none;
                 mask-image: none;
-                padding: 0 1.25rem 0.25rem;
+                padding: 0 1rem 0.25rem;
             }
-            .marquee-track {
-                animation: none;
-            }
-            .marquee-group[aria-hidden="true"] {
-                display: none;
-            }
+            .marquee-track { animation: none; }
+            .marquee-group[aria-hidden="true"] { display: none; }
         }
 
         /* ==========================================
@@ -813,11 +834,11 @@
         .branch-list {
             display: flex;
             flex-direction: column;
-            gap: 0.875rem;
+            gap: 0.75rem;
         }
 
         .branch-ho {
-            padding: 1rem;
+            padding: 0.875rem;
             border-radius: 0.75rem;
             background-color: var(--surface-main);
             border: 1px solid var(--border-card);
@@ -833,7 +854,7 @@
         .branch-ho-title-wrap {
             display: flex;
             align-items: center;
-            gap: 0.5rem;
+            gap: 0.45rem;
         }
 
         .pin-icon {
@@ -850,9 +871,9 @@
         }
 
         .ho-badge {
-            padding: 0.1875rem 0.625rem;
+            padding: 0.2rem 0.625rem;
             border-radius: 9999px;
-            background-color: var(--navy);
+            background-color: var(--crimson);
             color: #FFFFFF;
             font-size: 0.625rem;
             font-weight: 700;
@@ -865,12 +886,12 @@
             font-size: 0.8125rem;
             font-weight: 500;
             color: var(--text-secondary);
-            margin-top: 0.5rem;
-            line-height: 1.55;
+            margin-top: 0.45rem;
+            line-height: 1.5;
         }
 
         .branch-ho-action {
-            margin-top: 0.875rem;
+            margin-top: 0.75rem;
         }
 
         .branch-card {
@@ -880,30 +901,30 @@
             border: 1px solid var(--border-card);
             display: flex;
             flex-direction: column;
-            gap: 0.75rem;
+            gap: 0.625rem;
         }
 
         .branch-name {
             font-weight: 700;
-            font-size: 0.875rem;
+            font-size: 0.9375rem;
             color: var(--text-primary);
         }
 
         .branch-city {
-            font-size: 0.75rem;
+            font-size: 0.8125rem;
             font-weight: 500;
             color: var(--text-secondary);
-            margin-top: 0.125rem;
+            margin-top: 0.1rem;
         }
 
         /* ==========================================
-           SECTION 5: BUSINESS INFO & SECTION 6: FOOTER
+           SECTION 5: BUSINESS INFO & FOOTER
            ========================================== */
         .business-card {
             background-color: var(--navy);
             color: #FFFFFF;
             border-radius: var(--radius-card);
-            padding: 1.25rem;
+            padding: 1.125rem;
             box-shadow: 0 6px 18px -4px rgba(11, 30, 54, 0.25);
             border: 1px solid var(--navy-light);
             display: flex;
@@ -947,10 +968,10 @@
 
         .btn-copy {
             min-height: 44px;
-            min-width: 68px;
-            padding: 0.375rem 0.875rem;
+            min-width: 78px;
+            padding: 0.375rem 0.75rem;
             border-radius: var(--radius-btn);
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.12);
             border: 1px solid rgba(255, 255, 255, 0.28);
             color: #FFFFFF;
             font-size: 0.75rem;
@@ -959,17 +980,19 @@
             transition: background-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
         }
 
-        .btn-copy:hover {
+        .btn-copy:active {
+            transform: scale(0.96);
+        }
+
+        .btn-copy.is-copied {
             background-color: #FFFFFF;
             color: var(--navy);
+            border-color: #FFFFFF;
         }
 
-        .btn-copy:active {
-            transform: scale(0.95);
-        }
-
+        /* Extra bottom padding so Sticky Bottom Dock never covers copyright */
         .site-footer {
-            padding: 0.25rem 0 0.5rem;
+            padding: 0.25rem 0 calc(5.5rem + env(safe-area-inset-bottom));
             text-align: center;
         }
 
@@ -980,11 +1003,40 @@
         }
 
         /* ==========================================
-           TOAST NOTIFICATION
+           SMART THUMB-ZONE STICKY BOTTOM DOCK
+           ========================================== */
+        .sticky-dock {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            width: 100%;
+            max-width: 430px;
+            transform: translate(-50%, 110%);
+            z-index: 40;
+            background: rgba(255, 255, 255, 0.92);
+            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-card);
+            box-shadow: 0 -8px 24px -6px rgba(11, 30, 54, 0.14);
+            padding: 0.625rem 0.875rem calc(0.625rem + env(safe-area-inset-bottom));
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.5rem;
+            transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+            pointer-events: none;
+        }
+
+        .sticky-dock.is-visible {
+            transform: translate(-50%, 0);
+            pointer-events: auto;
+        }
+
+        /* ==========================================
+           TOAST NOTIFICATION (CLEARS STICKY DOCK)
            ========================================== */
         #toast {
             position: fixed;
-            bottom: 1.5rem;
+            bottom: calc(5.25rem + env(safe-area-inset-bottom));
             left: 50%;
             transform: translate(-50%, 1rem);
             max-width: calc(100vw - 2rem);
@@ -1018,64 +1070,33 @@
         }
 
         /* ==========================================
-           RESPONSIVE ENHANCEMENTS (>= 640px)
+           PHONE-FRAME PRESENTATION ON WIDE SCREENS (> 480px)
            ========================================== */
-        @media (min-width: 640px) {
+        @media (min-width: 481px) {
             body {
-                padding: 2.5rem 1rem;
+                background-color: var(--bg-desktop);
+                padding: 1.5rem 1rem;
             }
 
-            .hero-top-band {
-                padding: 1.25rem 1.5rem 1.5rem;
+            .card-shell {
+                max-width: 430px;
+                border-radius: 1.5rem;
+                border: 1px solid var(--border-card);
+                box-shadow: 0 24px 60px -15px rgba(11, 30, 54, 0.22);
             }
 
-            .hero-bottom-band {
-                padding: 1.5rem 1.5rem 1.75rem;
-            }
-
-            .company-name {
-                font-size: 1.375rem;
-            }
-
-            .content-stack {
-                padding: 1.25rem;
-            }
-
-            .contact-row,
-            .branch-card {
-                flex-direction: row;
-                align-items: center;
-                justify-content: space-between;
-            }
-
-            .btn-navy,
-            .btn-whatsapp,
-            .btn-subtle {
-                flex: none;
-                min-height: 38px;
-                padding: 0.5rem 0.875rem;
-            }
-
-            .btn-outline {
-                width: auto;
-                min-height: 38px;
-                padding: 0.5rem 1rem;
-            }
-
-            .btn-full {
-                width: 100%;
-                min-height: 40px;
-            }
-
-            .btn-copy {
-                min-height: 36px;
+            .sticky-dock {
+                border-left: 1px solid var(--border-card);
+                border-right: 1px solid var(--border-card);
+                border-top-left-radius: 1rem;
+                border-top-right-radius: 1rem;
             }
         }
     </style>
 </head>
 <body>
 
-    <!-- Main Mobile-First Corporate Container (max-width 440px) -->
+    <!-- Main Mobile-First Container -->
     <main class="card-shell">
 
         <!-- 4px Brand Crimson-to-Navy Corporate Accent Bar -->
@@ -1175,8 +1196,8 @@
                     <p class="dealer-slogan" data-i18n="dealerSlogan">Tough Nets for Rough Waters</p>
                 </div>
 
-                <!-- Primary Quick Actions -->
-                <div class="hero-actions">
+                <!-- Primary Quick Actions (Observed by IntersectionObserver for Sticky Dock) -->
+                <div id="hero-actions" class="hero-actions">
                     <button type="button" onclick="downloadVCard()" class="btn btn-hero-primary">
                         <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"></path>
@@ -1218,9 +1239,15 @@
                 <div class="contact-list">
                     <!-- Contact 1: Aswin -->
                     <div class="contact-row contact-row--bordered">
-                        <div>
+                        <div class="contact-head">
                             <p class="contact-name" data-i18n="contactAswin">Aswin</p>
-                            <p class="contact-number tabular-nums">+91 90374 51799</p>
+                            <button type="button" class="phone-copy-btn tabular-nums" onclick="copyText('+91 90374 51799', 'toastPhoneCopied')" aria-label="Copy Aswin's phone number">
+                                <span>+91 90374 51799</span>
+                                <svg class="phone-copy-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                                </svg>
+                            </button>
                         </div>
                         <div class="action-group">
                             <a href="tel:+919037451799" aria-label="Call Aswin" class="btn btn-navy">
@@ -1242,9 +1269,15 @@
 
                     <!-- Contact 2: Zemir -->
                     <div class="contact-row contact-row--bordered">
-                        <div>
+                        <div class="contact-head">
                             <p class="contact-name" data-i18n="contactZemir">Zemir</p>
-                            <p class="contact-number tabular-nums">+91 62382 95620</p>
+                            <button type="button" class="phone-copy-btn tabular-nums" onclick="copyText('+91 62382 95620', 'toastPhoneCopied')" aria-label="Copy Zemir's phone number">
+                                <span>+91 62382 95620</span>
+                                <svg class="phone-copy-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                                </svg>
+                            </button>
                         </div>
                         <div class="action-group">
                             <a href="tel:+916238295620" aria-label="Call Zemir" class="btn btn-navy">
@@ -1266,9 +1299,15 @@
 
                     <!-- Contact 3: Office Landline -->
                     <div class="contact-row">
-                        <div>
+                        <div class="contact-head">
                             <p class="contact-name" data-i18n="officeLandline">Office Landline</p>
-                            <p class="contact-number tabular-nums">0490 2551500</p>
+                            <button type="button" class="phone-copy-btn tabular-nums" onclick="copyText('0490 2551500', 'toastPhoneCopied')" aria-label="Copy Office Landline number">
+                                <span>0490 2551500</span>
+                                <svg class="phone-copy-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                                </svg>
+                            </button>
                         </div>
                         <a href="tel:04902551500" aria-label="Call Office Landline" class="btn btn-outline">
                             <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
@@ -1329,12 +1368,12 @@
                         <span class="supply-label" data-i18n="supplyAccessories">Net Accessories</span>
                     </div>
 
-                    <!-- 6. Fishing Hardware -->
+                    <!-- 6. Commercial Fishing Gear -->
                     <div class="supply-item">
                         <svg class="supply-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path>
                         </svg>
-                        <span class="supply-label" data-i18n="supplyHardware">Fishing Hardware</span>
+                        <span class="supply-label" data-i18n="supplyHardware">Commercial Fishing Gear</span>
                     </div>
                 </div>
             </section>
@@ -1346,8 +1385,8 @@
              ========================================== -->
         <section aria-label="Trusted Brands and Suppliers" class="marquee-section">
             <div class="marquee-header">
-                <h2 class="marquee-title" data-i18n="trustedBrands">Trusted Brands &amp; Suppliers</h2>
-                <span class="marquee-subtitle" data-i18n="alsoStocking">Also Stocking</span>
+                <h2 class="marquee-title" data-i18n="alsoStocking">Also Stocking</h2>
+                <span class="marquee-subtitle" data-i18n="genuineGear">Genuine Marine Gear</span>
             </div>
 
             <div class="marquee-viewport" tabindex="0" aria-label="Scrolling list of supplier logos">
@@ -1439,7 +1478,7 @@
                         <p class="info-label">GSTIN</p>
                         <p class="info-value tabular-nums">34ATYPV7095F1ZP</p>
                     </div>
-                    <button type="button" onclick="copyText('34ATYPV7095F1ZP', 'toastGstinCopied')" class="btn-copy">
+                    <button type="button" onclick="copyText('34ATYPV7095F1ZP', 'toastGstinCopied', this)" class="btn-copy">
                         <span data-i18n="copy">Copy</span>
                     </button>
                 </div>
@@ -1450,7 +1489,7 @@
                         <p class="info-label" data-i18n="emailLabel">Email</p>
                         <p class="info-value">sagaramahe2022@gmail.com</p>
                     </div>
-                    <button type="button" onclick="copyText('sagaramahe2022@gmail.com', 'toastEmailCopied')" class="btn-copy">
+                    <button type="button" onclick="copyText('sagaramahe2022@gmail.com', 'toastEmailCopied', this)" class="btn-copy">
                         <span data-i18n="copy">Copy</span>
                     </button>
                 </div>
@@ -1463,6 +1502,24 @@
 
         </div>
     </main>
+
+    <!-- Smart Thumb-Zone Sticky Bottom Dock (Slides up when Hero Actions scroll out of view) -->
+    <nav id="sticky-dock" class="sticky-dock" aria-label="Quick Actions">
+        <button type="button" onclick="downloadVCard()" class="btn btn-navy">
+            <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"></path>
+            </svg>
+            <span data-i18n="saveContact">Save Contact</span>
+        </button>
+        <a href="https://wa.me/919037451799?text=Hello%20Sagara%20Nets%20%26%20Accessories%2C%20I%20would%20like%20to%20enquire%20about%20fishing%20nets%20and%20marine%20supplies."
+            data-wa-number="919037451799"
+            target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+            <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 2C6.504 2 2.008 6.495 2.008 12.022c0 1.766.462 3.49 1.339 5.012L2 22l5.093-1.336a9.978 9.978 0 004.938 1.304h.004c5.526 0 10.022-4.496 10.022-10.023C22.057 6.495 17.558 2 12.031 2zm5.845 14.167c-.246.693-1.44 1.326-1.99 1.408-.506.075-1.163.106-1.878-.12-.434-.138-.993-.323-1.707-.631-3.003-1.296-4.963-4.337-5.113-4.537-.15-.2-1.222-1.625-1.222-3.1 0-1.475.774-2.201 1.049-2.501.275-.3.6-.375.8-.375.2 0 .4.002.575.01.184.009.431-.07.674.515.25.6.849 2.075.924 2.225.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.315.39-.45.525-.15.15-.306.313-.131.613.175.3.778 1.284 1.67 2.079 1.148 1.024 2.116 1.341 2.416 1.491.3.15.475.125.65-.075.175-.2.75-.875.95-1.175.2-.3.4-.25.675-.15.275.1 1.748.825 2.048.975.3.15.5.225.575.35.075.125.075.725-.171 1.418z"></path>
+            </svg>
+            <span data-i18n="whatsapp">WhatsApp</span>
+        </a>
+    </nav>
 
     <!-- Custom Accessible Toast Notification (No alert()) -->
     <div id="toast" role="status" aria-live="polite">
@@ -1526,9 +1583,9 @@
                 supplyFloats: 'Floats & Sinkers',
                 supplyPaints: 'Marine Paints',
                 supplyAccessories: 'Net Accessories',
-                supplyHardware: 'Fishing Hardware',
-                trustedBrands: 'Trusted Brands & Suppliers',
+                supplyHardware: 'Commercial Fishing Gear',
                 alsoStocking: 'Also Stocking',
+                genuineGear: 'Genuine Marine Gear',
                 ourBranches: 'Our Branches',
                 northMalabar: 'North Malabar',
                 branchMahe: 'Mahe',
@@ -1542,10 +1599,12 @@
                 maps: 'Maps',
                 emailLabel: 'Email',
                 copy: 'Copy',
+                copiedBtn: 'Copied ✓',
                 footerCopyright: '© Sagara Nets & Accessories',
                 waPrefill: 'Hello Sagara Nets & Accessories, I would like to enquire about fishing nets and marine supplies.',
                 toastGstinCopied: 'GSTIN copied!',
                 toastEmailCopied: 'Email copied!',
+                toastPhoneCopied: 'Phone number copied!',
                 toastLinkCopied: 'Page link copied!',
                 toastVcardDownloaded: 'Contact card (.vcf) downloaded!',
                 toastCopyFailed: 'Could not copy automatically.',
@@ -1581,9 +1640,9 @@
                 supplyFloats: 'ഫ്ലോട്ടുകളും സിങ്കറുകളും',
                 supplyPaints: 'മറൈൻ പെയിന്റുകൾ',
                 supplyAccessories: 'വല അനുബന്ധ സാമഗ്രികൾ',
-                supplyHardware: 'ഫിഷിംഗ് ഹാർഡ്‌വെയർ',
-                trustedBrands: 'പ്രമുഖ ബ്രാൻഡുകൾ',
+                supplyHardware: 'ഫിഷിംഗ് ഉപകരണങ്ങൾ',
                 alsoStocking: 'മറ്റ് വിതരണക്കാർ',
+                genuineGear: 'ഒറിജിനൽ മറൈൻ ഗിയർ',
                 ourBranches: 'ഞങ്ങളുടെ ശാഖകൾ',
                 northMalabar: 'വടക്കൻ മലബാർ',
                 branchMahe: 'മാഹി',
@@ -1597,10 +1656,12 @@
                 maps: 'മാപ്പ്',
                 emailLabel: 'ഇമെയിൽ',
                 copy: 'കോപ്പി',
+                copiedBtn: 'കോപ്പി ✓',
                 footerCopyright: '© സാഗര നെറ്റ്സ് & അക്സസറീസ്',
                 waPrefill: 'നമസ്കാരം സാഗര നെറ്റ്സ്, മത്സ്യബന്ധന വലകളെയും അനുബന്ധ ഉപകരണങ്ങളെയും കുറിച്ച് അന്വേഷിക്കാൻ ബന്ധപ്പെടുന്നു.',
                 toastGstinCopied: 'GSTIN കോപ്പി ചെയ്തു!',
                 toastEmailCopied: 'ഇമെയിൽ കോപ്പി ചെയ്തു!',
+                toastPhoneCopied: 'ഫോൺ നമ്പർ കോപ്പി ചെയ്തു!',
                 toastLinkCopied: 'ലിങ്ക് കോപ്പി ചെയ്തു!',
                 toastVcardDownloaded: 'കോൺടാക്റ്റ് കാർഡ് (.vcf) ഡൗൺലോഡ് ചെയ്തു!',
                 toastCopyFailed: 'കോപ്പി ചെയ്യാൻ കഴിഞ്ഞില്ല.',
@@ -1713,10 +1774,27 @@
 
         /**
          * Copies text to the clipboard using Clipboard API with execCommand fallback.
+         * Optionally flips a Copy button's label to "Copied ✓" for tactile feedback.
          * @param {string} text - String to copy.
          * @param {string} successKey - Translation key for toast feedback.
+         * @param {HTMLButtonElement} [triggerBtn] - Optional button to temporarily mark as copied.
          */
-        function copyText(text, successKey) {
+        function copyText(text, successKey, triggerBtn) {
+            const onSuccess = () => {
+                showToast(successKey || 'toastLinkCopied');
+                if (triggerBtn) {
+                    const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+                    const labelEl = triggerBtn.querySelector('span') || triggerBtn;
+                    triggerBtn.classList.add('is-copied');
+                    labelEl.textContent = dict.copiedBtn || 'Copied ✓';
+                    clearTimeout(triggerBtn._copyTimer);
+                    triggerBtn._copyTimer = setTimeout(() => {
+                        triggerBtn.classList.remove('is-copied');
+                        labelEl.textContent = (TRANSLATIONS[currentLang] || TRANSLATIONS.en).copy;
+                    }, 1800);
+                }
+            };
+
             const fallbackCopy = () => {
                 try {
                     const textArea = document.createElement('textarea');
@@ -1730,7 +1808,8 @@
                     textArea.setSelectionRange(0, 99999);
                     const successful = document.execCommand('copy');
                     document.body.removeChild(textArea);
-                    showToast(successful ? (successKey || 'toastLinkCopied') : 'toastCopyFailed');
+                    if (successful) onSuccess();
+                    else showToast('toastCopyFailed');
                 } catch (err) {
                     showToast('toastCopyFailed');
                 }
@@ -1738,7 +1817,7 @@
 
             if (navigator.clipboard && window.isSecureContext) {
                 navigator.clipboard.writeText(text)
-                    .then(() => showToast(successKey || 'toastLinkCopied'))
+                    .then(onSuccess)
                     .catch(() => fallbackCopy());
             } else {
                 fallbackCopy();
@@ -1767,47 +1846,28 @@
         }
 
         /**
-         * Generates and downloads a vCard 3.0 (.vcf) file with accurate company contact details.
+         * Shows the thumb-zone sticky bottom dock once the hero action buttons scroll out of view.
          */
-        function downloadVCard() {
-            try {
-                const vCardLines = [
-                    'BEGIN:VCARD',
-                    'VERSION:3.0',
-                    'FN:Sagara Nets & Accessories',
-                    'ORG:Sagara Nets & Accessories',
-                    'TITLE:All-Kerala Dealer for Janatha Fishnet',
-                    'TEL;TYPE=CELL,VOICE:+919037451799',
-                    'TEL;TYPE=CELL,VOICE:+916238295620',
-                    'TEL;TYPE=WORK,VOICE:+918089370666',
-                    'TEL;TYPE=WORK,VOICE:04902551500',
-                    'EMAIL;TYPE=PREF,INTERNET:sagaramahe2022@gmail.com',
-                    'ADR;TYPE=WORK:;;Opp. Old Fish Market\\, Main Road;Mahe;Pondicherry;673310;India',
-                    'NOTE:Contacts: Aswin (+91 90374 51799), Zemir (+91 62382 95620). Branches: Mahe Head Office (0490 2551500), Nileshwar (+91 80893 70666), Koyilandy (+91 90374 51799). GSTIN: 34ATYPV7095F1ZP',
-                    'END:VCARD'
-                ];
+        function initStickyDock() {
+            const heroActions = document.getElementById('hero-actions');
+            const dock = document.getElementById('sticky-dock');
+            if (!heroActions || !dock || !('IntersectionObserver' in window)) return;
 
-                const vCardData = vCardLines.join('\r\n');
-                const blob = new Blob([vCardData], { type: 'text/vcard;charset=utf-8' });
-                const url = URL.createObjectURL(blob);
-
-                const link = document.createElement('a');
-                link.href = url;
-                link.download = 'Sagara_Nets_and_Accessories.vcf';
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-
-                setTimeout(() => URL.revokeObjectURL(url), 1000);
-                showToast('toastVcardDownloaded');
-            } catch (err) {
-                showToast('toastVcardFailed');
-            }
+            const observer = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        dock.classList.toggle('is-visible', !entry.isIntersecting);
+                    });
+                },
+                { threshold: 0.1 }
+            );
+            observer.observe(heroActions);
         }
 
-        // Initialize marquee and restore saved language preference on page load
+        // Initialize marquee, sticky dock, and restore saved language preference on page load
         document.addEventListener('DOMContentLoaded', () => {
             renderSuppliers();
+            initStickyDock();
             let savedLang = 'en';
             try {
                 const stored = localStorage.getItem('sagara_lang');
